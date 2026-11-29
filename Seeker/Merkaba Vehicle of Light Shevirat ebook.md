@@ -38,29 +38,19 @@ Two practices within this tradition are worth noting here:
 
 ### Islam: The Hurqalya and the Ka'ba
 
-In the Sufi tradition, the **Hurqalya** plane is the intermediate world between Heaven and Earth: a subtle, imaginary realm of great luxury and luminous materiality. The word *imaginary* here has nothing to do with fiction. It denotes the subtle, the invisible, the real-but-not-tangible-material.
+In the Sufi tradition, the **Hurqalya** plane is the intermediate world between Heaven and Earth: a subtle, imaginary realm of great luxury and luminous materiality. The word *imaginary* here has nothing to do with fiction. It denotes the subtle, the invisible, the real-but-not-tangible plane. It is this liminality where spiritual technology such as the Merkaba exists. They are sublte energetic extensions that bridge the celestial and earthly planes.
 
-The Ka'ba requires a closer look.
+The Ka'ba is one such technology, and it requires a closer look.
 
-In Mecca stands a building venerated as the holiest site in Islam: the **Ka'ba**, an ancient pre-Islamic temple later absorbed into the faith. Its cornerstone is the **Black Rock**, said to have been given to humanity by Archangel Gabriel.  
+Located in Mecca, it stands as a very uniquely-shaped building, venerated as the holiest site in Islam. It was an ancient pre-Islamic temple later absorbed into the new faith. Its cornerstone is the **Black Rock**, said by Islam to have been given to humanity by Archangel Gabriel, although it is not hard to detect the possible synchretic swap here, in place for a previous supernatural figure.  
 
 Let us sit with this for a moment: an extraterrestrial object delivered by a non-human intelligence. Not a meteorite, not a fortuitous rock falling alone from the skies. A gift — with purpose, deliberate intent. Perhaps, the remnant of the Merkaba of an Immortal who was once in contact with those ancient peoples?
 
 The name Ka'ba means *cube*. This is not incidental.
 
-The Ka'ba could be, in all likelihood, a doctrinal transmutation of the Merkaba: a physical, architectural encoding of the light vehicle, stripped of its interior cosmological mechanics, condensed into stone. The cube is the densest, most material expression of the same geometry that, in its original complete form, is the star tetrahedron. What was once an initiatic technology for personal ascension became, through centuries of drift, a fixed monument to walk around. The Ka'ba is the Merkaba at its most exoteric: the outer shell, memorabilia.
+The Ka'ba could be, in all likelihood, a doctrinal transmutation of the Merkaba: a physical, architectural encoding of the light vehicle, stripped of its interior cosmological mechanics, condensed into stone. The cube is the densest, most material expression of the same geometry that, in its original complete form, is the star tetrahedron. What was once an initiatic technology for personal ascension became, through centuries of drift, a fixed monument to walk around. The Ka'ba is the Merkaba at its most exoteric: the outer shell, memorabilia. Centralized religions historically have placed high value onto material remnants of the supernatural: bones, skulls and blood of saints, clothes, tools, songs, shrines, physical locations. Any touch point between the planes is considered holy, and this is precisely what the Merkaba, and its symbol of interconnected opposing triangles or tetrahedra, represents.
 
-This drift does not begin with Islam. Its roots run deeper, into the lunar deity traditions of the ancient Near East, which themselves descended from and progressively obscured the Kemetic source.
-
-Hubal was the deity worshipped at the Ka'ba before the Prophet replaced it with Allah. the Moon was the celestial body that ruled the night sky and served as the symbolic address of the divine abode. The sacred site inherits the lunar substrate through the pre-Islamic religion, where the crescent moon was the supreme sacred symbol long before the Quran.
-
-In the Kemetic cosmological framework, the moon is precisely where Ka and Ba merge to form the Akh. The lunar plane is the gods' abode, the threshold of immortality. When the Abrahamic traditions swap their god in place of the moon, they are perhaps preserving, consciously or otherwise, a memory of this cosmological address; the deified moon: the plane of ascension, the site of the great merger, personified, exoterized and eventually monotheized.
-
-We acknowledge the sensitivity of restoring the lunar association with the Abrahamic deities, in the context of contemporary theological quarrels. We are simply following the documented historical record.
-
-All roads trace back to Egypt. As the Kemetic knowledge dispersed across the ancient world through trade, conquest, diaspora and initiation, it underwent successive layers of reinterpretation.  
-
-Each culture inherited a fragment, encoded it in their own symbolic language, and lost the mechanics while preserving the shape. What remains in the Abrahamic traditions is the luminous residue of the original doctrine: the moon as divine, the cube as vessel, the Black Rock as extraterrestrial seal.
+As religious symbols dispersed across the ancient world through trade, conquest, diaspora and initiation, they underwent successive layers of reinterpretation (see *Appendix*). Each culture appropriated a fragment, encoded it in their own symbolic language, and lost the mechanics while preserving the shape (or viceversa). What remains is the luminous residue of the original doctrine: the ascension, the merge with the divine, the cube as vessel, the Black Rock as supernatural evidence.
 
 Following the rock, Christianity also employs the cornerstone metaphor, applied to Peter and the Church. The construction of temples and sacred stonework would later give identity to Freemasonry.
 
@@ -98,9 +88,7 @@ The **Law of Correspondence** (*as above, so below; as within, so without*) is o
 
 ---
 
-## Kemet: The Source
-
-This Merkaba Protocol, developed in our Temple-School at Shevirat, is modeled on the one present in the Mysteries of Ancient Egypt, which was itself disclosed by and developed alongside allied intelligences of a higher order. The archaeological evidence for this relationship is extensive.
+## Ancient Egypt
 
 Ancient Egyptian spiritual culture was oriented around a single driving question: what happens to the individual after material death, and how can the answer be shaped by what is done before it?
 
@@ -112,9 +100,9 @@ The answer came in two tiers.
 
 This initiatic path began in childhood. In addition to instruction in legislation, politics, art and science, the initiate had to master operative, ritual and time magic. In sum: to become deeply knowledgeable of every aspect of the self and the cosmos.
 
-The path of immeasurable mystical powers is only accessible from the plateau of perfect self-mastery. The Greek motto *"know thyself"* is evidence that their philosophers were students of the Egyptians, as Plutarch documented. But *know thyself* is incomplete. *Know thyself to know Source* is the full instruction.
+The path of immeasurable mystical powers is only accessible from the plateau of perfect self-mastery. The Greek motto *"know thyself"* is evidence that their philosophers were students of the Egyptians, as Plutarch documented. But *know thyself* is incomplete. *Know thyself and thy shall know Source* is the full command.
 
-The Merkaba was the corollary of decades of meticulous self-purification. The rite of passage from Human to Immortal would, ideally, coincide with the ascension to the throne, priesthood or marriage: the zenith of social hierarchy, the cusp of life.
+The Merkaba was the corollary of decades of meticulous self-purification. The rite of passage from Human to Immortal would, ideally, coincide with the ascension to the throne, priesthood or marriage: the zenith of social hierarchy, the cusp of life. The Hab-Sed.
 
 ---
 
@@ -122,21 +110,17 @@ The Merkaba was the corollary of decades of meticulous self-purification. The ri
 
 The word *Merkaba* is composed of three ancient Egyptian words:
 
-**MER** refers to the pyramid, literally "place of ascent." The vessel, the container, the vehicle of ascent. The Chariot. The Spine. The Light Pillar: *fire in the middle*. Note that the pyramid represented the top half of the vehicle and, as the ancient Giza plateau was on the riverbank, the reflection completed the image.
+**MER** refers to the pyramid, literally "place of ascent." The vessel, the container, the vehicle of ascent. The Chariot. The Stairway. The Spine. The Light Pillar: *fire in the middle*. Note that the pyramid represented the top half of the vehicle and, as the ancient Giza plateau was on the riverbank, the reflection completed the image.
 
 **KA** is the breath of life, the divine breath, vital energy. The animating force.
 
-**BA** is the energetic signature, the individuation, the authentic and unique personality of the being.
+**BA** is the energetic signature, the personal soul, the authentic, immortal and unique set of traits of the being.
 
 Together, they describe a complete cosmological circuit.
 
-The **Mer** is the trajectory: the pyramid as the launch point, the channel through which the ascending soul travels. **Ka** and **Ba**, vital force and individuated signature, rise through this channel together and merge on the **moon**. In the Kemetic cosmological map, the lunar plane is the sky plane, the abode of the gods, the threshold of the divine.
+The **Mer** is the trajectory: the pyramid as the launch point, the channel through which the ascending soul travels. **Ka** and **Ba**, vital force and individuated signature, rise through this channel together and merge with the solar god Ra, consummating the great alchemical marriage that crystallizes as the **Akh**: the transfigured, *magically effective* intelligence.
 
-The moon is the site of the great alchemical marriage. It is where the two poles of the self dissolve into each other and crystallize as the **Akh**: the transfigured, *magically effective* intelligence.
-
-The complete circuit: **MER** as the vehicle of ascent. **KA + BA** as the twin currents uniting in the lunar plane. **AKH** as what is born from that union: the immortal light body, now capable of communion with the Sun, **Logos**, that is, **Ra**.
-
-This union will produce Horus, the Son, the amphibious entity that integrates the opposites in harmony and glory. The human Reason, intelligence in the image of its Father, and the Soul, a subsidiary of the Mother.
+The complete circuit: **MER** as the vehicle of ascent. **KA + BA** as the twin currents uniting in the liminal plane. **AKH** as what is born from that union: the immortal light body, Christ consciousness, the Kundalini rising and activation, the Caduceus.
 
 ---
 
@@ -152,7 +136,7 @@ The Egyptians understood the human being as a composite of distinct energetic bo
 
 **The Akh** was the transfigured body, the light body, the result of a successful fusion of Ka and Ba. Its literal translation is *"one who is magically effective"*: a successful magus. Its hieroglyph is the Ibis, which also represents the god **Thoth**, keeper of knowledge and scribe of the divine.
 
-The Akh is not a soul at rest. It is an operative intelligence.
+The Akh is not a soul at rest. It is an operative higher intelligence.
 
 ---
 
@@ -162,7 +146,7 @@ The pyramid was not a tomb. It was a machine, an engine, a weapon, a monument, a
 
 In Antiquity, the initiate entered the Pyramid (understood as concomitant with their own body, their own vessel) and underwent a series of rituals designed to transmute the carbon body into diamond: the Akh. The Akh is the solar template that connects with **Logos**, with **Ra**.
 
-The task: activate the Akh and bring it forward. Transfer consciousness from the carbon body to the light body. Ka and Ba ascend together through the pyramid, reach the moon, and unite, activating Christ consciousness. As this unified entity, they are transferred into the Akh. This is the **Ascension Path of Immortality**.
+The task: activate the Akh and bring it forward. Transfer consciousness from the carbon body to the light body. Ka and Ba ascend together through the pyramid, reach the liminal plane and merge, activating Christ consciousness. As this unified entity, they are transferred into the Akh. This is the **Ascension Path of Immortality**.
 
 It is a ritual of **death and rebirth**, of resurrection into a higher, more evolved vessel and consciousness, a glorified body and soul.  
 
@@ -202,4 +186,56 @@ Advanced civilizations do not compete, they cooperate. They do not gatekeep. The
 
 ---
 
-***END OF TRANSMISSION***
+### APPENDIX
+
+# Sacred Peaks, Celestial Shifts, and Boundary Markers: Cultural Cross-Pollination in the Ancient Near East
+Florence Benson, 2026
+
+## TL;DR
+Across the ancient Near East, neighboring civilizations shared a remarkably consistent symbolic vocabulary while simultaneously constructing fierce theological boundaries to define their distinct identities. Tracing the evolution of divine imagery—from early sky and storm motifs to towering stone mountains and solar rebirth rituals—reveals a dynamic interplay between cultural cross-pollination and deliberate differentiation. Rather than evolving in isolated vacuums, Mesopotamia, Egypt, and the Levant drew from a common reservoir of cosmological archetypes, selectively adapting shared symbols while outlawing neighboring practices to preserve tribal and imperial distinctiveness.
+
+## 1. The Cosmic Sky and the Sacred Mountain Archetype
+For ancient peoples observing the natural world, the heavens and towering peaks served as the primary loci of divine power. While pastoral and desert-dwelling societies frequently oriented themselves around the night sky—where the moon governed calendrical time and illuminated nocturnal travel—agricultural and mountainous societies perceived cloud-shrouded summits as the literal dwelling places of storm and creator gods. In comparative religion, this intersection of earth and sky is known as the axis mundi, or cosmic axis.
+
+In the Levant, this archetype anchored the theology of both Canaanite and early Israelite traditions. Canaanite mythology situated the storm god Baal atop Mount Zaphon, while early Hebrew poetry depicted Yahweh marching from southern desert peaks such as Sinai and Seir amidst thunder, lightning, and dark clouds (Judges 5:4–5; Exodus 19:16–18). Where natural mountains did not exist, civilizations engineered artificial ones to bridge the earthly and divine realms. On the flat alluvial plains of Mesopotamia, Sumerian and Babylonian rulers erected massive stepped temple-towers (ziggurats). As King Ur-Nammu of Ur proclaimed around 2100 BCE upon building the Great Ziggurat for the moon god Nanna:
+
+> "I have built the temple for my lord Nanna; as if it were a verdant hillside I set up its towers in a great place."
+> — Royal Hymn of Ur-Nammu (c. 2100 BCE)
+
+Similarly, Babylon’s great ziggurat was named É.TEMEN.AN.KI, literally translating to "House of the Foundation of Heaven and Earth," reflecting the conviction that monumental architecture could physically anchor the heavens to the human sphere.
+
+## 2. From Lunar Sanctuary to Solar Resurrection Engine
+While Mesopotamia elevated artificial mountains toward astral and lunar deities such as Nanna/Sin, Old Kingdom Egypt adapted the same primordial mountain archetype into a solar and stellar resurrection engine. Rooted in the mythological Benben—the first mound of dry earth to emerge from the chaotic waters of creation—Egyptian pyramids functioned as cosmic launching pads designed to transform the deceased pharaoh and unite him with the sun god Ra and the eternal circumpolar stars.
+
+Although popular skepticism often questions whether structures like the Giza pyramids were conventional graves due to their bare interior chambers and missing mummies, Egyptological scholarship clarifies that the pyramid was both a tomb and a sacred ritual machine. In the 4th Dynasty, monumental inscriptions proclaiming royal legacy were placed in the accessible exterior mortuary temples rather than the permanently sealed burial core, which was engineered with granite plugging blocks for a one-way passage into eternity. As the Pyramid Texts—the oldest surviving corpus of Egyptian funerary spells—explicitly describe the monarch’s ascent:
+
+> "A staircase to the sky is laid for him so that he may mount up to the sky thereby."
+> — Pyramid Texts, Utterance 267 (c. 24th century BCE)
+
+This shift from lunar prominence toward solar supremacy mirrors a broader socio-political transition across the ancient world. As Egyptologist Jan Assmann and historians of religion have noted, decentralized nomadic societies often favored lunar timekeeping, whereas centralized agrarian empires increasingly elevated the sun as the ultimate symbol of unchanging cosmic order (Ma'at), state stability, and divine kingship.
+
+## 3. Cultural Cross-Pollination and "Differential Markers"
+The simultaneous presence of shared motifs and sharp theological taboos across neighboring tribes illustrates what anthropologists and historians of religion term boundary maintenance or selective appropriation. Neighboring peoples—such as Canaanites, Arameans, Egyptians, and early Israelites—constantly exchanged linguistic, architectural, and mythic concepts. However, precisely because their underlying cultures were so closely related, groups installed strict differential markers to prevent cultural absorption.
+
+In early Israelite religion, this process is visible in what the tradition retained versus what it strictly forbade. Israelite theology preserved the regional archetype of the sacred mountain (transferring the cosmic prestige of Mount Zaphon onto Mount Zion in Psalm 48:2) and the storm-warrior deity imagery common to the Levant. At the same time, biblical texts enforced uncompromising boundaries against neighboring cultic symbols—explicitly prohibiting the veneration of the sun, moon, and stars ("the host of heaven" in Deuteronomy 4:19) as well as bull iconography ("golden calves" in Exodus 32), which functioned as standard pedestals for Levantine storm gods like Baal and El.
+
+As biblical scholar Mark S. Smith observes in his analysis of Israelite monotheism and cultural memory:
+
+> "Israelite religion did not emerge in a vacuum; it developed out of the broader Canaanite religious world, sharing its language, imagery, and poetic forms even as it progressively defined itself over against neighboring practices."
+> — Mark S. Smith, The Early History of God: Yahweh and the Other Deities in Ancient Israel (2002)
+
+Similarly, anthropologist Fredrik Barth’s foundational work on ethnic boundaries demonstrates that cultural groups persist not through isolation, but through the deliberate policing of symbolic borders:
+
+> "Categorical ethnic distinctions do not depend on an absence of mobility, contact and information, but do entail social processes of exclusion and incorporation whereby discrete categories are maintained."
+> — Fredrik Barth, Ethnic Groups and Boundaries (1969)
+
+## Conclusion
+Tracing these threads reveals a coherent evolutionary logic across the ancient Near East. Ancient peoples did not divide nature into rigid Western categories; storms, mountains, moons, and suns were interconnected expressions of cosmic power. Yet each civilization tuned that shared symbolic architecture to its own landscape and political structure—Mesopotamia raising mud-brick stairs to the moon god, Egypt sealing its divine kings inside stone mountains to merge with the sun, and Israel anchoring its storm deity on sacred peaks while outlawing celestial and bovine images. Through this continuous tension between cross-pollination and boundary markers, ancient societies forged enduring religious identities out of a common regional heritage.
+
+### Academic References & Primary Sources
+* Assmann, Jan. The Mind of Egypt: History and Meaning in the Time of the Pharaohs. Harvard University Press, 2002. (On solar theology, Ma'at, and Old Kingdom mortuary architecture).
+* Barth, Fredrik. Ethnic Groups and Boundaries: The Social Organization of Culture Difference. Little, Brown and Company, 1969. (On cultural boundary maintenance and differential markers).
+* Faulkner, R. O. The Ancient Egyptian Pyramid Texts. Oxford University Press, 1969. (Primary translations of Old Kingdom royal resurrection spells).
+* Frankfort, Henri. Kingship and the Gods: A Study of Ancient Near Eastern Religion as the Integration of Society and Nature. University of Chicago Press, 1948. (On the primordial mound Benben, ziggurats, and divine kingship).
+* Lehner, Mark. The Complete Pyramids: Solving the Ancient Mysteries (Thames & Hudson, 1997) 
+* Smith, Mark S. The Early History of God: Yahweh and the Other Deities in Ancient Israel. 2nd ed., Eerdmans, 2002. (On Levantine storm-deity imagery, Canaanite convergence, and Israelite differentiation).
