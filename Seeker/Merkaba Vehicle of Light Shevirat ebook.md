@@ -158,7 +158,7 @@ The **Ankh** (or *Anj*) is the key to the individual vessel. In the hands of its
 
 ---
 
-> From Elite Knowledge to Lost Art
+> ***From Elite Knowledge to Lost Art***
 
 > In ancient times, the alchemical metamorphosis and the Merkaba were the crowning achievement of a praxis restricted to the Pharaohs and royalty, priests, favorites, scribes and top dignitaries. The Incarnate Gods, the Royals, were understood as a qualitatively different order of being from their vassals, regardless of wealth or status.
 
