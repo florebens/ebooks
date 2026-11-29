@@ -1,8 +1,8 @@
 # MERKABA: VEHICLE OF LIGHT
 
-**By Florence Benson**  
+### **By Florence Benson**  
 
-*Shevirat, 2026*
+### *Shevirat, 2026*
 
 ---
 
@@ -158,38 +158,24 @@ The **Ankh** (or *Anj*) is the key to the individual vessel. In the hands of its
 
 ---
 
-## From Elite Knowledge to Lost Art
+> From Elite Knowledge to Lost Art
 
-In ancient times, the alchemical metamorphosis and the Merkaba were the crowning achievement of a praxis restricted to the Pharaohs and royalty, priests, favorites, scribes and top dignitaries. The Incarnate Gods, the Royals, were understood as a qualitatively different order of being from their vassals, regardless of wealth or status.
+> In ancient times, the alchemical metamorphosis and the Merkaba were the crowning achievement of a praxis restricted to the Pharaohs and royalty, priests, favorites, scribes and top dignitaries. The Incarnate Gods, the Royals, were understood as a qualitatively different order of being from their vassals, regardless of wealth or status.
 
-Important names were written or carved inside the **cartouche**, which represents the Merkaba, to signal: this is an Immortal.
+> Important names were written or carved inside the **cartouche**, which represents the Merkaba, to signal: this is an Immortal.
 
-Over time, access to this knowledge was broadened. Very few people could afford the ritual, and fewer still approached it with the necessary skills. The ritual lost its effectiveness, then its original meaning, and finally degraded to inconsequential mimesis.
+> Over time, access to this knowledge was broadened. Very few people could afford the ritual, and fewer still approached it with the necessary skills. The ritual lost its effectiveness, then its original meaning, and finally degraded to inconsequential mimesis.
 
-Reproducing the rite today is impossible. Even with miraculous access to the occult knowledge, the incantations, the mechanics (none of which were ever written down, by the hermetic nature of the transmission), the pyramid is no longer active. And contemporary subjectivity would be utterly discordant with the process.
+> Reproducing the rite today is impossible. Even with miraculous access to the occult knowledge, the incantations, the mechanics (none of which were ever written down, by the hermetic nature of the transmission), the pyramid is no longer active. And contemporary subjectivity would be utterly discordant with the process.
 
-Therefore, **Shevirat** does not attempt to revive or restore ancient practices. If something was lost, it was for a reason. Each culture molds its own relationship with the divine. And institutionalized religions are, from **Shevirat**'s perspective, **obsolete** to the needs of the contemporary human psyche. We are on the brink of an unprecedented evolutionary leap. The species requires a spiritual architecture built for this moment.
-
----
-
-## The Path Available Now
-
-At this cultural threshold, a more organic path has become available, as a historical exception: a way to unite Ka and Ba, activate the Akh, ascend and activate the Merkaba.
-
-This is what **Shevirat** has to offer: a simplified retrieval of the **Crystalline Path to Logos**, an intensive process of psychic healing and sovereign self-development, as an *express initiation* to immortality.
-
-The souls incarnated at this time, circa 2024, are fully equipped to complete this process. All it takes is the choice to begin.
-
-The Merkaba, in its essence, is a vibration: the purity, coherence and alignment of the self-sovereign path. Enlightenment achieved by alchemical grit and skill, discipline and devotion to excellence. The expansion of the Human Machine to and beyond its limits, through curiosity, harmony and a sense of play. The whimsical and the magical are, after all, deeply intertwined.    
-
-Advanced civilizations do not compete, they cooperate. They do not gatekeep. They do not *work* in the way we understand the word. What they do is create worlds of unfathomable complexity and sophistication, continuously. This is what Humanity yearns to become. The next step of our Evolution, once upon a time, and once again, within reach.
+> Therefore, **Shevirat** does not attempt to revive or restore ancient practices. If something was lost, it was for a reason. Each culture molds its own relationship with the divine. catered to the needs of the contemporary human psyche. Humanity requires a spiritual architecture designed specifically for this moment.
 
 ---
 
 ### APPENDIX
 
 # Sacred Peaks, Celestial Shifts, and Boundary Markers: Cultural Cross-Pollination in the Ancient Near East
-Florence Benson, 2026
+### Florence Benson, 2026
 
 ## TL;DR
 Across the ancient Near East, neighboring civilizations shared a remarkably consistent symbolic vocabulary while simultaneously constructing fierce theological boundaries to define their distinct identities. Tracing the evolution of divine imagery—from early sky and storm motifs to towering stone mountains and solar rebirth rituals—reveals a dynamic interplay between cultural cross-pollination and deliberate differentiation. Rather than evolving in isolated vacuums, Mesopotamia, Egypt, and the Levant drew from a common reservoir of cosmological archetypes, selectively adapting shared symbols while outlawing neighboring practices to preserve tribal and imperial distinctiveness.
