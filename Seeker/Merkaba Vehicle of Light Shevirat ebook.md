@@ -52,11 +52,9 @@ The Ka'ba could be, in all likelihood, a doctrinal transmutation of the Merkaba:
 
 This drift does not begin with Islam. Its roots run deeper, into the lunar deity traditions of the ancient Near East, which themselves descended from and progressively obscured the Kemetic source.
 
-**Yahweh** (*Yah*) and **Allah** (*Lah*, from *Al-Ilah*, "the God") are both lunar deities in origin. *Yah* is cognate with the ancient Semitic moon, the celestial body that ruled the night sky and served as the symbolic address of the divine abode. *Allah* inherits the same lunar substrate through the pre-Islamic Arabian pantheon, where the crescent moon was the supreme sacred symbol long before the Quran.
+Hubal was the deity worshipped at the Ka'ba before the Prophet replaced it with Allah. the Moon was the celestial body that ruled the night sky and served as the symbolic address of the divine abode. The sacred site inherits the lunar substrate through the pre-Islamic religion, where the crescent moon was the supreme sacred symbol long before the Quran.
 
-In the Kemetic cosmological framework, the moon is precisely where Ka and Ba merge to form the Akh. The lunar plane is the gods' abode, the threshold of immortality. When the Abrahamic traditions name their god after the moon, they are perhaps preserving, consciously or otherwise, a memory of this cosmological address.
-
-Yah and Lah are the deified moon: the plane of ascension, the site of the great merger, personified, exoterized and eventually monotheized.
+In the Kemetic cosmological framework, the moon is precisely where Ka and Ba merge to form the Akh. The lunar plane is the gods' abode, the threshold of immortality. When the Abrahamic traditions swap their god in place of the moon, they are perhaps preserving, consciously or otherwise, a memory of this cosmological address; the deified moon: the plane of ascension, the site of the great merger, personified, exoterized and eventually monotheized.
 
 We acknowledge the sensitivity of restoring the lunar association with the Abrahamic deities, in the context of contemporary theological quarrels. We are simply following the documented historical record.
 
@@ -76,7 +74,7 @@ Transfiguration, body of light, ascension without death: these are not poetic me
 
 The body of Jesus undergoes a remarkable series of physical transformations: the taboric light radiating from his skin, the stigmata, sweating blood, light and blood and water ejected from his side. Bread and wine become his flesh and blood at every Mass. Lazarus returns from death. Jesus himself returns from death. The doctrine of Judgement Day promises that all the dead will be bodily resurrected.
 
-The body, it seems, is of extreme importance to Christianity, even as it is often treated as an obstacle or a burden during the life of the devout. The Egyptians, as we will see, were similarly preoccupied with the body after the life force had left it.
+The flesh container, it seems, is of extreme importance to Christianity, even as it is often treated as an obstacle or a burden during the life of the devout. The Egyptians, as we will see, were similarly preoccupied with the body after the life force had left it.
 
 The takeaway is simple: the human vessel is extraordinarily flexible in its materiality. It moves across the spectrum of density and light with ease, given the right conditions.
 
@@ -124,7 +122,7 @@ The Merkaba was the corollary of decades of meticulous self-purification. The ri
 
 The word *Merkaba* is composed of three ancient Egyptian words:
 
-**MER** refers to the pyramid, literally "place of ascent." The vessel, the container, the vehicle of ascent. The Chariot. The Spine. The Light Pillar: *fire in the middle*.
+**MER** refers to the pyramid, literally "place of ascent." The vessel, the container, the vehicle of ascent. The Chariot. The Spine. The Light Pillar: *fire in the middle*. Note that the pyramid represented the top half of the vehicle and, as the ancient Giza plateau was on the riverbank, the reflection completed the image.
 
 **KA** is the breath of life, the divine breath, vital energy. The animating force.
 
