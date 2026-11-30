@@ -185,6 +185,7 @@ These secondary emergency circuits will never be deactivated. They get adopted a
   <img src="https://github.com/florebens/ebooks/blob/7ef927872bfc3ad9270314cf48b52fa4de097f0a/Wounded/img/toxic-cycle.png">
 </div>
   
+
 These *ad hoc* circuits establish toxic cycles of energy. They achieve the primary goal, which is to relieve the duct, but at enormous cost: inefficient, ineffective, and creating a whole new set of energetic needs just to be sustained. Each peak of the cycle is extremely expensive for the body, producing cortisol, adrenaline, accelerating heart rate, etcetera. Every ounce of the system is occupied in this ordeal, this tour de force. Thus, a toxic cycle compromises the mental, emotional, physical, and spiritual bodies all at once, draining resources, leaving nothing available to invest in virtuous spirals or cycles of ascension. Each iteration weakens the system further and effectively withdraws it from coherent cycles of liberation. The continuity of toxic cycles, of doom spirals, is what eventually leads to wear, illness, and death: total entropy.
 
 Even without major crises, The thermodynamic endpoint is precise: the system stops receiving genuine novelty, the tmarginal energy gain per iteration approaches zero, the circuit runs but generates nothing. Slow entropy. Not breakdown, just diminishing return until stillness. The container is reused in iteration after iteration, pulled from the Memory library and refilled with the same content. Familiarity costs less to process, which means it also yields less. The circuit runs cheaper and emptier simultaneously. This is the **thermodynamic theory of death**.
@@ -273,7 +274,11 @@ Then the circuit restarts.
 
 A partial, unstructured release has occurred, but the original packet regenerates, searching for its correct, definitive resolution. With every iteration the packet grows stronger, more aggressive, a nightmarish Terminator, because it is trying to break through the barrier the MB keeps raising against it. Eventually it becomes unrecognizable, further and further from its original form, making it harder and harder to find the exact alphanumeric string to release it.
 
-*Fig. 4 — The Trauma key vs the organic sequence that emerges from the packet itself*
+
+<div align="center">
+  <p><strong>Fig. 4 — The Trauma key vs the organic sequence that emerges from the packet itself</strong></p>
+  <img src="https://github.com/florebens/ebooks/blob/699aa51fe9e14f2f414cbe07a4691252ac7c2dd7/Wounded/img/lockkey.png">
+</div>
 
 Talk therapy tries, in a fairly rudimentary way, to provide tools for building a verbal container that serves the patient. Its success rate, though, is low: it rarely manages to drain the energy accumulated over years of ad hoc and secondary circuits, stagnant packets, leaks, and so forth.
 
