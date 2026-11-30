@@ -142,8 +142,7 @@ Healers can assist, orient, and hold space and presence, so their own healthy te
 
 <div align="center">
   <p><strong>Fig. 2 — Information processing in a healthy system</strong></p>
-  <img src="[./images/your-image.png"](https://github.com/florebens/ebooks/blob/bc43fa95313559cd5dd6cab2df0798dec8c31295/Wounded/img/healthy-cycle.png
-)>
+  <img src="https://github.com/florebens/ebooks/blob/bc43fa95313559cd5dd6cab2df0798dec8c31295/Wounded/img/healthy-cycle.png">
 </div>
 
 
