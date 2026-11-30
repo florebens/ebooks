@@ -139,7 +139,12 @@ The question, then, is how to make the cycle conscious, since most of it is not;
 
 Healers can assist, orient, and hold space and presence, so their own healthy template can serve the wounded party for imitation and replication (this is what the mirror function of neurons, or *empathy*, is for). Like an attunement fork, a healer sets the frequency, and the distorted system catches up. This is what we call **coregulation**.
 
-*Fig. 2 — Information processing in a healthy system*
+
+<div align="center">
+  <p><strong>Fig. 2 — Information processing in a healthy system</strong></p>
+  <img src="[./images/your-image.png"](https://github.com/florebens/ebooks/blob/bc43fa95313559cd5dd6cab2df0798dec8c31295/Wounded/img/healthy-cycle.png
+)>
+</div>
 
 ---
 
