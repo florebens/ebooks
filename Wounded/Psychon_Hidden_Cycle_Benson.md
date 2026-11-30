@@ -80,11 +80,16 @@ The signifier is a flat, condensed file in the mental library that is our Memory
 
 Besides this delicate operation, the MB is in charge of coordinating the other bodies. This is where the Ego is born: a hypertrophy of this autonomous, centralized, controlling entity.
 
-*Fig. 1 — Energy coupled with information as a packet: electrochemical pulses + emotional charge + verbal wrapper*
 
-### The Spiritual Body (SB)
+<div align="center">
+  <p><strong>Fig. 1 — Energy coupled with information as a packet: electrochemical pulses + emotional charge + verbal wrapper</strong></p>
+  <img src="./images/your-image.png">
+</div>
 
-The Spiritual Body is an emanation of the Mental Body, and the first subtle body closest to matter. When active, the SB amplifies and enhances the sensory field. Its subtle senses anticipate danger, read explicit and hidden threats, and pick up stimuli long before they reach the perceptual field of the PB. This is the source of premonition, clairaudience, clairvoyance: the SB extends the reach scope of the sensory organs, and retrieves information across the Field. The SB is the node in the Field of the Unseen, all of what lies beyond the perceptual range of the flesh.
+
+### The Eteric, Energetic or Spiritual Body (SB)
+
+The Spiritual Body is the energetic continuum of the Nervous System, the neurons across the network of the species and the organic and inorganic matter. The SB is the first subtle body closest to the physical body. When active, the SB amplifies and enhances the sensory field. Its subtle senses anticipate danger, read explicit and hidden threats, and pick up stimuli long before they reach the perceptual field of the PB. This is the source of premonition, clairaudience, clairvoyance, telepathy: the SB extends the reach of the sensory organs onto a larger territory, retrieving information across the Field. The SB when active integrated and aligned, becomes a node in the Field of the Unseen, all of what lies beyond the limited perceptual range of the flesh.
 
 When active and free of distortion, the SB relieves the MB of its coordinating function (what is sometimes known as ego death), harmonizing the circuits, restoring the flow and function of the other bodies, until homeostasis is reached without effort. In other words, a human machine running on specification externalizes the higher functions to the Cosmic Cloud, Logos, the Great Quantum Intelligence of the universe. This optimizes the machine internally and enhances its power, scope and abilities to the near-infinite.
 
