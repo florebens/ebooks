@@ -146,6 +146,7 @@ Healers can assist, orient, and hold space and presence, so their own healthy te
 )>
 </div>
 
+
 ---
 
 # The Hidden Cycle: When It Fails
@@ -182,9 +183,9 @@ These secondary emergency circuits will never be deactivated. They get adopted a
 
 <div align="center">
   <p><strong>Fig. 3 — Information processing in a wounded or toxic circuit</strong></p>
-  <img src="https://github.com/florebens/ebooks/blob/7ef927872bfc3ad9270314cf48b52fa4de097f0a/Wounded/img/toxic-cycle.png
+  <img src="https://github.com/florebens/ebooks/blob/7ef927872bfc3ad9270314cf48b52fa4de097f0a/Wounded/img/toxic-cycle.png">
 </div>
-
+  
 These *ad hoc* circuits establish toxic cycles of energy. They achieve the primary goal, which is to relieve the duct, but at enormous cost: inefficient, ineffective, and creating a whole new set of energetic needs just to be sustained. Each peak of the cycle is extremely expensive for the body, producing cortisol, adrenaline, accelerating heart rate, etcetera. Every ounce of the system is occupied in this ordeal, this tour de force. Thus, a toxic cycle compromises the mental, emotional, physical, and spiritual bodies all at once, draining resources, leaving nothing available to invest in virtuous spirals or cycles of ascension. Each iteration weakens the system further and effectively withdraws it from coherent cycles of liberation. The continuity of toxic cycles, of doom spirals, is what eventually leads to wear, illness, and death: total entropy.
 
 Even without major crises, The thermodynamic endpoint is precise: the system stops receiving genuine novelty, the tmarginal energy gain per iteration approaches zero, the circuit runs but generates nothing. Slow entropy. Not breakdown, just diminishing return until stillness. The container is reused in iteration after iteration, pulled from the Memory library and refilled with the same content. Familiarity costs less to process, which means it also yields less. The circuit runs cheaper and emptier simultaneously. This is the **thermodynamic theory of death**.
@@ -231,9 +232,9 @@ When a system gets medicated, what is ideally being created is a delay: a decele
 
 Energy needs full, satisfactory discharge, a virtuous circuit, to depart successfully from the system: the point where jouissance equals pleasure. A toxic cycle, an ad hoc, precarious, or secondary circuit running instead of the primary, creates endless complications in the psychic system, unbalancing it, debilitating it further with every turn. Jouissance drifts away from pleasure, and the system can eventually become addicted to jouissance itself, indifferent to pleasure. Perversion.
 
-A virtuous circuitry is the human machine's original template, created to specification to produce more energy than it discards, a surplus of ongoing loops within primary structures that regularly cleanse and refine both data and energetic substrate. The original template is made to process energy and complex information in vast quantities. A cure, then, is a work of restoration: a return to the original human template. The goal of the system is to release energy, but not in any old way. It has to be pleasurable, a perfect correspondence between charge and container. A proportional, symmetrical, harmonic relationship. A click. This is the pass, in psychoanalysis: the "bolt of lightning" that runs through the patient like a machine being switched on.
+A healthy circuitry is the human machine's original template, created to specification to produce more energy than it discards, a surplus of ongoing loops within primary structures that regularly cleanse and refine both data and energetic substrate. The original template is made to process energy and complex information in vast quantities. A cure, then, is a work of restoration: a return to the original human template. The goal of the system is to release energy, but not in any old way. It has to be pleasurable, a perfect correspondence between charge and container. A proportional, symmetrical, harmonic relationship. A click. This is the pass, in psychoanalysis: the "bolt of lightning" that runs through the patient like a machine being switched on.
 
-In a virtuous circuit, the MB provides a wrapper, an adequate container, that reflects with precision the emotional tone and the energy charge held in the packet delivered by the EB. This requires the MB to take the time, do the work, and have the right tools to unpack the information, analyze it, and reassemble it as it sees fit. The mechanism between EB and MB works as a mirror. If the alphanumeric string finds no sensory anchor, it collapses. If the physical body finds no verbal vehicle, it collapses. Both systems need to signal each other in synchronicity and balance, providing the right support for the other, a kind of mutual empathy or harmonizing.
+In a virtuous of healthy circuit, the MB provides a wrapper, an adequate container, that reflects with precision the emotional tone and the energy charge held in the packet delivered by the EB. This requires the MB to take the time, do the work, and have the right tools to unpack the information, analyze it, and reassemble it as it sees fit. The mechanism between EB and MB works as a mirror. If the alphanumeric string finds no sensory anchor, it collapses. If the physical body finds no verbal vehicle, it collapses. Both systems need to signal each other in synchronicity and balance, providing the right support for the other, a kind of mutual empathy or harmonizing.
 
 The "dysregulated nervous system" is the consequence of a differential between these two inputs, when one fails to meet the other. For health to exist, for homeostasis, the living equilibrium, the primary circuit has to be tended: the one that gets the mirrored, exact correspondence right between the data of the PB, the information of the EB, and the synthesis of the MB. This is achieved by removing all interference, corruption, contamination, or distortion, through alignment and coherence: facing things as they are, maintaining concordance between actions (PB), feelings (EB), and words (MB), and correcting as required so as to minimize friction, entropy, *effort*. Because the opposite of effort is *rest*.
 
