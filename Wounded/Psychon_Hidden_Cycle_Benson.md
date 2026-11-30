@@ -284,11 +284,11 @@ Talk therapy tries, in a fairly rudimentary way, to provide tools for building a
 
 If we stopped pathologizing these imbalances and paid attention to their mechanics instead, it would become evident that all mental disorders and chronic conditions run on the principle of cyclicity, and that their disarray informs us about the nature and characteristics of that particular distortion. This holds for isolated symptoms as much as for chronic or severe conditions, from ADHD and autism to bipolar disorder, psychosis, complex post-traumatic stress, borderline, and others.
 
-In a bipolar pendulum, for instance, the asymptote turns out to be four movements rather than two: alongside the mania-depression polarity, the manic pole coexists with moments of paralysis, depersonalization, and the like. A depressive episode, similarly, coexists with very high doses of anxiety, compulsion, insomnia, tachycardia, by way of compensation.
+In a bipolar pendulum, for instance, the curve turns out to be four movements rather than two: alongside the mania-depression polarity, the manic pole coexists with moments of paralysis, depersonalization, and the like. A depressive episode, similarly, coexists with very high doses of anxiety, compulsion, insomnia, tachycardia, by way of compensation. A shadow curve, in other words, so the polarity not only manifests in two separate times, but rather in four, where they are also overlapping.
 
 
 <div align="center">
-  <p><strong>Fig. 5 — Asymptote of the bipolar cycle/strong></p>
+  <p><strong>Fig. 5 — Curve of the bipolar cycle</strong></p>
   <img src="https://github.com/florebens/ebooks/blob/5e469dc63b6d9b8039551245c2b06ff1e16c525f/Wounded/img/bipolarcycle.png">
 </div>
 
