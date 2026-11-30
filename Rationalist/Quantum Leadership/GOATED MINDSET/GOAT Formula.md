@@ -73,4 +73,4 @@ If any of these is lacking, inconsistent, or compromised, no amount of self-work
 
 ## The Pull Factor©
 
-The process needs a direction, and that direction is the Vision. A clear, specific goal with defined parameters acts like gravity: it draws effort toward itself and makes the journey feel weightless. 
+The process needs a direction, and that direction is the Vision. A clear, specific goal with defined parameters acts like gravity, making the journey feel weightless. 
