@@ -362,4 +362,4 @@ It is designed for healers and the wounded alike. We encourage self awareness an
 
 ---
 
-*The Psychon And The Hidden Cycle*. Florencia Benson. Shevirat, 2026. CC BY 4.0
+*The Psychon And The Hidden Cycle*. Florence Benson. Shevirat, 2026. CC BY 4.0
