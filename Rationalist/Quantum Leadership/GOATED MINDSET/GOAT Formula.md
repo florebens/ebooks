@@ -1,6 +1,6 @@
 # The Formula to Becoming a GOAT
 
-### Florence Benson, © Shevirat Framework 
+### *Florence Benson, © Shevirat Framework* 
 
 You don't need one great talent to adopt the GOAT mentality. GOAT is not talent but a mindset. Talent is the byproduct.
 
@@ -30,10 +30,10 @@ GOATs are easy to tell apart from those who fail upwards because they are consta
 For the true GOATs, the ethical decision making is embedded in their craft. It is not an addendum, not an overstructure, but a cornerstone of their standing.
 
 
-—---
+_____________________________________________
 
 # The Certified Formula for Flawless Success™
-### Florence Benson, ©Shevirat Framework
+### *Florence Benson, ©Shevirat Framework*
 
 Three blocks, four pillars. The baseline conditions to achieve anything are health related; the blocks to build are attitude oriented. The roof is the Vision. Let's get to it:
 
@@ -42,9 +42,11 @@ The mind is the central command of the whole operation. It is the navigation sys
 
 Three programs run inside it:
 
-• Self-talk: the running commentary that shapes mood and behavior.
-• The preset belief system: the assumptions inherited or adopted before conscious choice.
-• Trauma processing: how past events are stored, filed, and replayed.
+> • Self-talk: the running commentary that shapes mood and behavior.
+
+> • The preset belief system: the assumptions inherited or adopted before conscious choice.
+
+> • Trauma processing: how past events are stored, filed, and replayed.
 
 These three programs make or break a trajectory. Deep Reprogramming® means deconstructing and rebuilding each of them thoroughly and deliberately, rather than letting them run as defaults.
 
@@ -52,9 +54,7 @@ These three programs make or break a trajectory. Deep Reprogramming® means deco
 
 Everyone accumulates three types of distortion in the energy field: parasites, leaks, and implants. 
 
-Maintenance means cutting old cords, clearing lingering egregores from past places and experiences, and releasing toxic or karmic attachments. It also includes a sharp audit of the Inner Circle©. Not everyone who has access to you should keep it.
-
-Whatever one's metaphysical vocabulary, the practical content is the same: periodically inventory what and whom you are carrying, and put down what no longer belongs.
+Maintenance means cutting old cords, clearing lingering egregores from past places and experiences, and releasing toxic or karmic attachments. It also includes a sharp audit of the Inner Circle©. Access to you should be a renewable membership with clear standards, no exceptions.
 
 ## 3. Consistency
 
