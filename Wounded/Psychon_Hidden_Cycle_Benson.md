@@ -83,7 +83,7 @@ Besides this delicate operation, the MB is in charge of coordinating the other b
 
 <div align="center">
   <p><strong>Fig. 1 — Energy coupled with information as a packet: electrochemical pulses + emotional charge + verbal wrapper</strong></p>
-  <img src="./images/your-image.png">
+  <img src="https://github.com/florebens/ebooks/blob/d13d73bfbd9bebd347b365041f913b6cee3aa98c/Wounded/img/psychon.png">
 </div>
 
 
