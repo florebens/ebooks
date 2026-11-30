@@ -1,6 +1,7 @@
 # The Formula to Becoming a GOAT
 
-### *Florence Benson, © Shevirat Framework* 
+*Florence Benson, © Shevirat Framework* 
+-----------
 
 You don't need one great talent to adopt the GOAT mentality. GOAT is not talent but a mindset. Talent is the byproduct.
 
@@ -17,7 +18,7 @@ Hone in your discernment abilities to shut down the voices, spaces and faces tha
 ## 3. Reprogramming
 GOATs have the ability to reprogram themselves to accomodate their goal. There are no fixed personalities, no ego. Detachment is a feature, not a bug.
 
-## 4. Make the necessary adjustments
+## 4. Make the Necessary Adjustments
 GOATs make the necessary changes with no hesitation or delay. Walk the talk. There is no such thing as second guessing. Firm and precise is the hand!
 
 ## 5. Beauty is King
@@ -29,12 +30,16 @@ GOATs are easy to tell apart from those who fail upwards because they are consta
 ## 7. Ethics Not Optional
 For the true GOATs, the ethical decision making is embedded in their craft. It is not an addendum, not an overstructure, but a cornerstone of their standing.
 
+## 8. Keep Your Promises
+The Word of a GOAT is Gold. Especially when making promises to oneself, as it is a commitment to the Inner Child. Never break a promise and the Universe will respond in kind.
+
 
 _____________________________________________
 
 # The Certified Formula for Flawless Success™
-### *Florence Benson, ©Shevirat Framework*
 
+*Florence Benson, ©Shevirat Framework*
+--------
 Three blocks, four pillars. The baseline conditions to achieve anything are health related; the blocks to build are attitude oriented. The roof is the Vision. Let's get to it:
 
 ## 1. Mind Space Command
