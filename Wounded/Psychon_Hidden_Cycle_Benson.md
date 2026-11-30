@@ -286,7 +286,11 @@ If we stopped pathologizing these imbalances and paid attention to their mechani
 
 In a bipolar pendulum, for instance, the asymptote turns out to be four movements rather than two: alongside the mania-depression polarity, the manic pole coexists with moments of paralysis, depersonalization, and the like. A depressive episode, similarly, coexists with very high doses of anxiety, compulsion, insomnia, tachycardia, by way of compensation.
 
-*Fig. 5 — Asymptote of the bipolar cycle*
+
+<div align="center">
+  <p><strong>Fig. 5 — Asymptote of the bipolar cycle/strong></p>
+  <img src="https://github.com/florebens/ebooks/blob/5e469dc63b6d9b8039551245c2b06ff1e16c525f/Wounded/img/bipolarcycle.png">
+</div>
 
 A psyche in addiction will generate the vital charge needed to produce tension, a delta between abstinence (contraction) and discharge (expansion). In the same way, a bipolar presentation compensates a period of mania (expansion) with one of depression (contraction), usually matched in intensity and duration, plus a surplus: the surplus that allows the circuit to restart.
 
