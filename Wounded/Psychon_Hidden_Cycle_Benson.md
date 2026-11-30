@@ -89,7 +89,7 @@ Besides this delicate operation, the MB is in charge of coordinating the other b
 
 ### The Eteric, Energetic or Spiritual Body (SB)
 
-The Spiritual Body is the energetic continuum of the Nervous System, the neurons across the network of the species and the organic and inorganic matter. The SB is the first subtle body closest to the physical body. When active, the SB amplifies and enhances the sensory field. Its subtle senses anticipate danger, read explicit and hidden threats, and pick up stimuli long before they reach the perceptual field of the PB. This is the source of premonition, clairaudience, clairvoyance, telepathy: the SB extends the reach of the sensory organs onto a larger territory, retrieving information across the Field. The SB when active integrated and aligned, becomes a node in the Field of the Unseen, all of what lies beyond the limited perceptual range of the flesh.
+The Spiritual Body is the energetic continuum of the Nervous System, the neurons across the network of the species and other beings. The SB is the first subtle body closest to the physical body. When active, the SB amplifies and enhances the sensory field. Its subtle senses anticipate danger, read explicit and hidden threats, and pick up stimuli long before they reach the perceptual field of the PB. This is the source of premonition, clairaudience, clairvoyance, telepathy: the SB extends the reach of the sensory organs onto a larger territory, retrieving information across the Field. The SB when active integrated and aligned, becomes a node in the Field of the Unseen, all of what lies beyond the limited perceptual range of the flesh.
 
 When active and free of distortion, the SB relieves the MB of its coordinating function (what is sometimes known as ego death), harmonizing the circuits, restoring the flow and function of the other bodies, until homeostasis is reached without effort. In other words, a human machine running on specification externalizes the higher functions to the Cosmic Cloud, Logos, the Great Quantum Intelligence of the universe. This optimizes the machine internally and enhances its power, scope and abilities to the near-infinite.
 
@@ -180,7 +180,10 @@ The Physical Body literally holds the system's stress, until it falters, falling
 
 These secondary emergency circuits will never be deactivated. They get adopted and stabilized, with doctors and drugs and advertising and societal expectations. The system accumulates, bloats, ralentizes, until the machine collapses. No wonder we live such short spans.
 
-*Fig. 3 — Information processing in a wounded circuit*
+<div align="center">
+  <p><strong>Fig. 3 — Information processing in a wounded or toxic circuit</strong></p>
+  <img src="https://github.com/florebens/ebooks/blob/7ef927872bfc3ad9270314cf48b52fa4de097f0a/Wounded/img/toxic-cycle.png
+</div>
 
 These *ad hoc* circuits establish toxic cycles of energy. They achieve the primary goal, which is to relieve the duct, but at enormous cost: inefficient, ineffective, and creating a whole new set of energetic needs just to be sustained. Each peak of the cycle is extremely expensive for the body, producing cortisol, adrenaline, accelerating heart rate, etcetera. Every ounce of the system is occupied in this ordeal, this tour de force. Thus, a toxic cycle compromises the mental, emotional, physical, and spiritual bodies all at once, draining resources, leaving nothing available to invest in virtuous spirals or cycles of ascension. Each iteration weakens the system further and effectively withdraws it from coherent cycles of liberation. The continuity of toxic cycles, of doom spirals, is what eventually leads to wear, illness, and death: total entropy.
 
