@@ -289,8 +289,8 @@ In a bipolar pendulum, for instance, the curve turns out to be four movements ra
 
 <div align="center">
   <p><strong>Fig. 5 — Curve of the bipolar cycle</strong></p>
-  <img src="https://github.com/florebens/ebooks/blob/5e469dc63b6d9b8039551245c2b06ff1e16c525f/Wounded/img/bipolarcycle.png">
-</div>
+  <img src="https://github.com/florebens/ebooks/blob/a68576b10f5cd12f83ddafde28ae555d8e381234/Wounded/img/bp.png">
+  </div>
 
 A psyche in addiction will generate the vital charge needed to produce tension, a delta between abstinence (contraction) and discharge (expansion). In the same way, a bipolar presentation compensates a period of mania (expansion) with one of depression (contraction), usually matched in intensity and duration, plus a surplus: the surplus that allows the circuit to restart.
 
