@@ -34,11 +34,11 @@ We will also explore the role of the critical mass needed to consider an evoluti
 
 The first order of business during the Event is to remain calm, present, grounded and *online*. Fear is the only enemy, the real threat. Facing reality soberly, on the other hand, enables preparation, a sensible plan to address it. Activating the Shamanic OS, the proper gear to navigate the systemic collapse of the old reality, is the way to go.
 
-This is the time of the **Yin Revolution** (see *SPITRA Manifesto*), where a highly advanced cohort of souls take over the ontological project of humanity in order to divert it towards a forked timeline, the one that leads to its perfect realization. 
+This is the time of the **Yin Revolution** (see *SPITRA Manifesto*), where a highly advanced cohort of souls take over the ontological project of humanity in order to divert it towards a forked timeline, the one that leads to its perfect realization, the Golden Timeline. 
 
 The designated souls shall remain anchored in the 5D whilst conducting their ordinary business. The Community of Sovereign Souls (CSS) does not flee from reality, but rather doubles down on their firm standing. The predisposition is of soldier monks, militant ascets, radiant lethal lotuses.
 
-For the humble, everything is as it should be. Life is a loan, incarnation a rental. The stoic preserves the unshakable core while the context crumbles.
+For the humble initiate, everything is always as it should be. Life is a loan, incarnation a rental. The stoic preserves the unshakable core while the context crumbles.
 
 The monk laughs in the eye of the firestorm.
 
