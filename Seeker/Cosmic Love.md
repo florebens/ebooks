@@ -307,8 +307,13 @@ From this point onward, then, everything that is not karmically homologated disa
 
 Let us speak plainly: this is the end of incarnations, the moment of truth both for the individual and the collective. Not only their permanence on the material realm is at stake, but that of their Innate or immortal soul: many will be cast in the Cosmic Cauldron for energy recycling, ending their journey altogether. Those who pass through the portal successfully, on the contrary, will remain in their immortal diamond state, inhabiting earthly Nirvana, creating what they wish with the power of gods. The others — consciousnesses trapped, by fear or by choice, in the qliphotic inertia — will disintegrate into Oblivion, spiritual death, their energy freed and available to be reconverted in the eternal cycle of the Cosmos.
 
-### Everyone is Karmically Liable
-One final consideration, not minor, regarding Divine Justice and trapped consciousnesses. As mentioned earlier, all creatures of the cosmos that are granted free will, also possess a radical responsibility, for their acts, words, thoughts, and omissions. Therefore, in the discussion of whether a capital penalty would truly be applicable to those who are genuinely subjugated, asleep, at the mercy of parasitic malevolent entities — yes, they are co-opted, but they act with full consent and participation. Their free will, their capacity to distinguish good from evil remains intact; their integrity has never been compromised beyond their own consent.
+### Ontology of evil
+
+One final consideration, not minor, regarding Divine Justice and consciousness: Everyone is Karmically Liable. 
+
+Evil is not the absence of Light or Knowledge, but a match between the vessel and the parasite. Evil is an infection, and the vesssel is a willing host, a conscious charter of the foreign entity's agenda. This is how NPCs are born; not from an innocent state of sleep, but a dormant cell of evil, an available placement, a useful pawn. There is no void in the Universe, every position is taken by one of the Forces. 
+
+As mentioned earlier, all creatures of the cosmos that are granted free will, therefore they also possess a radical responsibility, for their acts, words, thoughts, and omissions. Therefore, in the discussion of whether a penalty would truly be applicable to those who are genuinely subjugated, asleep, at the mercy of parasitic malevolent entities — yes, they are co-opted, but they act with full consent and participation. Their free will, their capacity to distinguish good from evil remains intact; their integrity has never been compromised beyond their own consent.
 
 The incarnated consciousness that finds itself in denial does so to safeguard its ego, its identity; possession intervenes in this gap of cognitive dissonance. The co-opted (or, more precisely, recruited) consciousness is in a state of refusal to grow, enclosing itself in a stubborn loop of victimhood and scarcity. In extreme cases, we encounter psychopathies: a soul already definitively alienated, divorced, surrendered to the QQFF.
 
