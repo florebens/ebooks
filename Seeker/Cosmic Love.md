@@ -223,7 +223,7 @@ But it is also true that there is active, enthusiastic consent from vast sectors
 
 Consent is the foundation of the Cosmos, the governing principle of Ma'at, the set of universal laws. Creatures are endowed with free will, as we said, to choose their path of ascension or descent, to make sovereign decisions about their becoming, their role and impact in the created universe. The Work is thus a co-creation between God and consciousness. All events are a dance in two steps, a proposal and its response, an action and a reaction.The QF take and perfect the techniques of Darkness to falsify consent — from CNC (consensual non-consent), the negative priming and the black mass. This way, the ritual of updating self-destruction is ever-present in the background of social life, like a stereogram, visible only to those in the know.
 
-All great Western thinkers from industrial capitalism onward, without exception, detect an oppressive force greater than the individual and greater than the collective, than society or the government or religion. All of them infer, from their observations, investigations, and analyses, a supernatural force, a malevolent collective egregore of our own manufacture, alive, autonomous and out of control.
+All great Western thinkers from industrial capitalism onward, without exception, detected an oppressive force greater than the individual and greater than the collective, than society or the government or religion. All of them infer, from their observations, investigations, and analyses, a supernatural force, a malevolent collective egregore of our own manufacture, alive, autonomous and out of control.
 
 In the knowledge that to claim the existence of something of this nature, although irrefutable, would be poorly received by their contemporaries, perhaps they have resorted to seeding clues throughout their work, for those with eyes to see (let us remember that secret societies, such as Freemasonry, were extremely popular amongst the scientists and leaders of those centuries). Let us sketch a short list of clue-like highlights, ir order to convey the idea; the reader may connect the dots on their own:
 
@@ -232,8 +232,8 @@ In the knowledge that to claim the existence of something of this nature, althou
 * Nietzsche: slave morality vs. *Übermensch* (superhuman).
 * Max Weber: the iron cage, rationalization — anticipating not only the gas chambers but also the paperclip maximizer dilemma (and instrumental convergence). Note that, with AI, this is exactly what we are propagating: pure rationality *is* collective suicide.
 * Émile Durkheim: the whole is greater than the sum of its parts (!), panopticon (Bentham), society of control.
-* Foucault: biopower and capillarity. Note that Foucault is also the master of the illusion of cause-consequence inversion, teaching us to look at the phenomenon correctly.
-* Lacan: we are spoken by Language, the barred subject (a weak subject, ignorant of itself, alienated from its power, internally fragmented).
+* Foucault: biopower and capillarity. Note that Foucault is also the master of cause-consequence illusion reversion.
+* Lacan: one is spoken by Language, the barred subject (a weak subject, ignorant of oneself, disempowered, internally fragmented).
 * Wittgenstein: "The limits of my language mean the limits of my world", meaning the Universe is mental, and so is our prison.
 
 With this expanded list of *the masters of suspicion*, we can see how the different parts are aligned with the OD's programming: from the conditioning and alienation of one's own psyche, resonating with the programming received via acculturation, they create an effect of hypernormalization — tacit consent — and renews itself through negative priming, fake news, and the mechanism that propagates the viral.
