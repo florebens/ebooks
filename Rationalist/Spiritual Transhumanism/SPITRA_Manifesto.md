@@ -26,6 +26,8 @@ In other words, kindness is less a bribe to the gatekeepers of the heavens and m
 
 Yes, humans can evolve into a higher echelon of evolution within this lifetime. Transcendence is not for the dead or the saints exclusively, it is the natural state of the human machine operating on specification. 
 
+Masters of the East lack the Ambition, whilst Masters of the West lack the Heart: this is why we are not all Immortal yet.
+
 Holiness, illumination, is not something optional to perhaps pursue but, rather, the succesful completion of an evolutionary process that humanity is meant to undergo, both individually and as a species. 
 
 Indeed, rather than enhancing the caterpillar, SPITRA acknowledges the need to first complete the metamorphosis process as inscribed in the Human Template. Actualizing this information will then provide the correct infrastructure to immortalize; a Diamantine Butterfly, as opposed to a cybernetic worm.
