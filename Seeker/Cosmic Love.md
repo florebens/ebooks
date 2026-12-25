@@ -88,22 +88,30 @@ It is as if Gaia invited us to live in a state of grace amid the chaos, to look 
 
 Find the rhythm: dance and fight, bake and suffer, caress and conquer. Treat these days as a ceremony, with presence and intention.
 
-8. The Solar Flash
+## 8. The Solar Flash
 Around 2060, give or take fifteen years, the two temporalities will converge. The Occlusive Device is destroyed and the full Light of Source pours over the Earth.
 Apocalypse means revelation, an unveiling. What tears is the parasol. The Occlusive Device is destroyed, and what it hid from us stands in plain sight.
 The author has seen it. In the vision, the light does not burn. It is delicious, like golden hour: immense joy, such relief. It passes through the whole body like a laser scanner, deep and thorough, transforming its configuration down to the molecular level. The body grows lighter and crystallized. Others writhe in pain, because they had not done the work.
 Those who have prepared are transfigured without dying. Those who cannot match the frequency shall not pass. This is the end of incarnations here, and the reason to begin preparation work today.
 Preparing for a catastrophe is never pleasant. It is still an act of love, toward yourself and toward those who will look to you.
-9. Homo Christos: conscious speciation
+
+## 9. Homo Christos
+
 The Event triggers a mutation. We evolve past nature, which selects blindly, and choose our next form: the first stage of light body beings. This is the Homo Christos, the Original Human Template fully activated, healed, enlightened and connected.
+
 On the other side waits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana. We call it Maat. Here every human is a node online with Logos, with instant learning and the powers long told of saints and siddhas.
-And when every restriction is off, Logos still asks its question:
-What needs to exist?
-Wanting survives. What ends is scarcity and lack. Desire, freed from survival, becomes a creative instrument: what deserves to exist, and what form shall it take?
+
+And when every restriction is off, the sovereign soul asks the Logos Question:
+
+***What needs to exist?***
+
+What ends is scarcity and lack. Desire, freed from survival, becomes a creative instrument: what deserves to exist, and what form shall it take?
+
 The mark of a higher civilization is that work to earn gives way to work as play, expansion and exploration. We grow because growing is a joy, through integrity and alignment, with nothing to extract from anyone. Skill and vision, the functional and the beautiful, lift each other higher.
-We call the successful ones Shevirat. In Lurianic Kabbalah, shevirat ha-kelim is the breaking of the vessels, the rupture that makes tikkun necessary. The Shevirat is what comes through the break as something new.
-This is the dialectic of spiritual evolution. Light meets Darkness, its adversary and complement, and is tempered by the friction. The parasite offers no such friction: it only drains, and the soul must outlast it. What emerges is a new entity, one that did not exist before.
-The break was never the end of the vessel. It was the start of a new one.
+
+We call the successful ones Shevirat. In Lurianic Kabbalah, *shevirat ha-kelim* is the breaking of the vessels, the rupture that makes tikkun necessary. The Shevirat is what comes through the break as something new.
+
+This is the dialectic of spiritual evolution. Light meets Darkness, its adversary and complement, and is tempered by the friction. What emerges is a new entity, like a dragonfly that moltens iterations until the last cycle becomes a phase transition: not continuity, a miracle that is encoded in the design and activated under the right conditions, timing, and is consummated when exposed to the light.
 
 ## 10. The Earth for the Righteous
 
