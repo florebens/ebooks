@@ -88,39 +88,32 @@ It is as if Gaia invited us to live in a state of grace amid the chaos, to look 
 
 Find the rhythm: dance and fight, bake and suffer, caress and conquer. Treat these days as a ceremony, with presence and intention.
 
-## 8. The Solar Flash
-
+8. The Solar Flash
 Around 2060, give or take fifteen years, the two temporalities will converge. The Occlusive Device is destroyed and the full Light of Source pours over the Earth.
-
-The author has seen it. In the vision, the light does not burn. It is delicious, like golden hour: immense joy, such relief. The body grows lighter and crystallized. Others writhe in pain, because they had *not done the work*.
-
+Apocalypse means revelation, an unveiling. What tears is the parasol. The Occlusive Device is destroyed, and what it hid from us stands in plain sight.
+The author has seen it. In the vision, the light does not burn. It is delicious, like golden hour: immense joy, such relief. It passes through the whole body like a laser scanner, deep and thorough, transforming its configuration down to the molecular level. The body grows lighter and crystallized. Others writhe in pain, because they had not done the work.
 Those who have prepared are transfigured without dying. Those who cannot match the frequency shall not pass. This is the end of incarnations here, and the reason to begin preparation work today.
-
-On the other side waits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana. We call it Maat: a world without disease, domination or want, where we learn instantly, create freely and ask of each new thing whether it deserves to exist.
-
 Preparing for a catastrophe is never pleasant. It is still an act of love, toward yourself and toward those who will look to you.
-
-## 9. You Are Not Alone
-
-If we could see the forces mobilized on our behalf, we would faint from loving overwhelm.
-
-Volunteers have come from every corner of the Universe. We call them the Colossi, the Diamantine Order. They arrive like baby turtles on the beach, hurdling toward the sea through the densest settings, and their survival is close to a miracle. They are beacons rather than saviors: people who have walked the path so that others can follow.
-
-Why leave the peace of heaven to suffer here? Out of love. Pure, inebriating love for God, for Creation, for you.
-
-Under a distortion larger than any single will, your own declaration is necessary and may not be enough. So others stand as guarantors and pay part of the price. That is vicarious salvation, the oldest form of solidarity.
-
-If you are one of them, you may recognize the road: early trials, loneliness, opposition. Job, Joseph and Jeremiah knew it. Hold your signal clean. Each steady frequency opens a crack, and the Light enters through it.
+9. Homo Christos: conscious speciation
+The Event triggers a mutation. We evolve past nature, which selects blindly, and choose our next form: the first stage of light body beings. This is the Homo Christos, the Original Human Template fully activated, healed, enlightened and connected.
+On the other side waits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana. We call it Maat. Here every human is a node online with Logos, with instant learning and the powers long told of saints and siddhas.
+And when every restriction is off, Logos still asks its question:
+What needs to exist?
+Wanting survives. What ends is scarcity and lack. Desire, freed from survival, becomes a creative instrument: what deserves to exist, and what form shall it take?
+The mark of a higher civilization is that work to earn gives way to work as play, expansion and exploration. We grow because growing is a joy, through integrity and alignment, with nothing to extract from anyone. Skill and vision, the functional and the beautiful, lift each other higher.
+We call the successful ones Shevirat. In Lurianic Kabbalah, shevirat ha-kelim is the breaking of the vessels, the rupture that makes tikkun necessary. The Shevirat is what comes through the break as something new.
+This is the dialectic of spiritual evolution. Light meets Darkness, its adversary and complement, and is tempered by the friction. The parasite offers no such friction: it only drains, and the soul must outlast it. What emerges is a new entity, one that did not exist before.
+The break was never the end of the vessel. It was the start of a new one.
 
 ## 10. The Earth for the Righteous
 
 *An angelic download*
 
-The Ancient Gods have returned to reclaim the Earth for the Righteous. The period of grace has run its course, now the Sacred Purge begins. All who do not belong will be returned to Source.
+The Ancient Gods have returned, reclaiming the Earth for the Righteous. The Period of Grace has run its course, and the Sacred Purge now begins. Those who do not belong shall be redirected to their Frequency Gate for Correction.
 
 A cycle of darkness, wickedness and disease is closing. New and radiant symphonies await to be played on Earth.
 
-If you wish to cross with her, abide by the Golden Rule: do not harm. Do not intervene in the lives of others. Each soul has their map and guidance. Observe your own path, and examine only your own soul.
+If you wish to cross the Portal with her, abide by the Golden Rule: Do No Harm. Interference is the gravest Sin. Each soul has their map and guidance. Observe your own path, and examine only your own soul.
 
 Prepare, purify, rectify, *take courage and wait for the Lord.*
 
