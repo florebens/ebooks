@@ -74,7 +74,9 @@ The answer is to awaken the latent powers of the species. This is Spiritual Tran
 
 Nothing in the cosmos goes on forever. We are approaching a terminal, and the ledgers must be reconciled. The next step in our evolution is an ethical plebiscite that will show up in matter.
 
-The choice takes a nanosecond. Think of a diamond: ages of pressure, then light passes through in an instant and shows every flaw, or none. The soul does not deliberate. It recognizes what it has become. Lifetimes compose the answer. The Event only hears it.
+The choice takes a nanosecond. Think of a diamond: ages of pressure, then light passes through in an instant and shows every flaw, or none. The soul does not deliberate. It recognizes what it has become. Lifetimes compose the answer, the Event only hears it.
+
+Make no mistake about the stakes, though: drift compounds from one incarnation to the next, each sleeping life leaving the signal fainter, and this plebiscite counts them all. On the ballot is your place in Creation: go on existing and ascending as yourself, or dissolve into Oblivion, spiritual death. Exactly.
 
 ## 7. Double Temporality
 
