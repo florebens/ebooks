@@ -115,7 +115,7 @@ It is to be expected that, in the intimacy of our spirit, the echo of a memory s
 
 ## 10. The Pressure Cooker 
 
-Immense external pressure is not growth, but evolution. A chrysalis from the inside is chaotic, painful, overwhelming, helpless — indistinguishable from torture.
+Immense external pressure is not there for growth, but for mutation. A chrysalis from the inside is chaotic, painful, overwhelming, helpless — indistinguishable from torture.
 
 The material realm will implode under the weight of its own density. The mainstream narrative will overcharge your nervous and limbic system, the goal is to paralyze the prey with fear and horror, too stunned to think, react, or flee. 
 
