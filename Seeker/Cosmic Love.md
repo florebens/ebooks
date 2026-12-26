@@ -108,29 +108,13 @@ What is asked of us in this hour is to work towards bursting the container open 
 
 The crown jewel, the piece that completes and activates the entire project, is not power, not goodness, not perfection: it is **love**. Not as vacuous sentimentalism, evasion, or bypassing, but as Eros, the creative force that propels the Cosmos: desire, appetite, attraction, gravity, magnetism, the vital spark as well as the lightning bolt, the volcano, the storm. Creation and destruction, the two faces of love and its infinite dance.
 
-We are asked to acknowledge the immensity of what we are traversing, which pis truly phenomenal: a portal to a new humanity, more harmonious, more authentic and therefore diverse, more creative, more abundant, and sovereign. A hyper-humanity, or pure humanity expressed in its full power: free from oppression, distortion, abuse, it can finally unravel in its full glory.
+We are asked to acknowledge the immensity of what we are traversing, the sacred and trascendental nature of the threshold. 
 
-The Universe and its Creator invite us to reclaim our place in the brotherhood of advanced intelligences, a role we once knew well.
+The Universe and its Creator, furthermore, invite us to reclaim our place in the brotherhood of advanced intelligences, a role we once knew well.
 
 It is to be expected that, in the intimacy of our spirit, the echo of a memory stirs, a nostalgia for that era, for Nirvana, for embodying total freedom, with the unlimited and responsible power of the gods. A primordial longing to return to cosmic nakedness, to the unabashed pride of a perfect being.
 
-## 10. The Solar Flash
-
-Around 2060, give or take fifteen years, the two temporalities will converge. The Occlusive Device is destroyed and the full Light of Source pours over the Earth.
-
-*Apocalypse* means revelation, an unveiling. What tears is the parasol. What it hid from us stands in plain sight.
-
-The author has seen it. In the vision, the light does not burn. It is delicious, like golden hour: immense joy, such relief. It passes through the whole body like a laser scanner, deep and thorough, transforming its configuration down to the molecular level. The body grows lighter and crystallized. Others writhe in pain, because they had *not done the work*.
-
-Those who have prepared are transfigured without dying. Those who cannot match the frequency shall not pass. This is the end of incarnations here, and the reason to begin preparation work today.
-
-Preparing for a catastrophe is never pleasant. It is still an act of love, toward yourself and toward those who will look to you.
-
-Creating heaven on earth, or Nirvana, requires a frequency of play, expansion, and exploration. The Higher Intelligence values growth as the fruit acquired through integrity and alignment, rather than parasitism and scarcity.
-
-On the other side of the tribulation awaits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana. We call it Maat. In the 5D and beyond, everyone is healed, enlightened and connected: the Golden Timeline.
-
-## 11. The Pressure Cooker 
+## 10. The Pressure Cooker 
 
 Immense external pressure is not growth, but evolution. A chrysalis from the inside is chaotic, painful, overwhelming, helpless — indistinguishable from torture.
 
@@ -145,6 +129,23 @@ Observe your thoughts and emotions, detach from fixed identity, depart from the 
 Remain grounded in the higher perspective, root in the heavens, head planted in the fertile soil (the hanged man archetype). Let your thoughts drain out, pour them into the ground, to be reclaimed by nature. Let Gaia in, open up to her ancestral wisdom. She keeps the records of prior portals, our playbooks and maps.
 
 By the end of the tribulation, some will be diamonds, others will be dust.
+
+## 11. The Solar Flash
+
+Around 2060, give or take fifteen years, the two temporalities will converge. The Occlusive Device is to be destroyed, and the full Light of Source shall pour over the Earth, unobstructed.
+
+*Apocalypse* means revelation, an unveiling. The parasol ks teared down: what was hid from us, now stands in plain sight.
+
+The author has been given a number of visions of the Event. In them, the pour of divine light does not burn. It is rather delicious, like golden hour. The feeling is of immense joy, shedding tears of relief. The Light passes through the whole body like a laser scanner, deep and thorough, transforming its configuration down to the molecular level. The body grows lighter and crystallized. Others writhe in pain, because, a Voice said, they have *not done the work*.
+
+Those who have prepared, thus, are transfigured without dying. Those who cannot match the frequency shall not pass. 
+
+This portal is the end of incarnations here on Earth, as we ascend into immortality, human RSI. Another reason, perhaps, to begin preparation work today.
+
+Bracing for a catastrophe is never pleasant. It is still an act of love, toward yourself and toward those who will look to you.
+
+On the other side of the tribulation awaits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana, Diamantine Realm... In the 5D and beyond, everyone is healed, enlightened and connected: citizens of the Golden Timeline.
+
 
 ## 12. Homo Christos
 
