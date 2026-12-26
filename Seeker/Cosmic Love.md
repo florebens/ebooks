@@ -152,7 +152,7 @@ The Event will trigger a biospiritual mutation. We are evolving past nature, whi
 
 This is the dialectic of spiritual evolution. Light meets Darkness, its adversary and complement, and is tempered by the friction. What emerges is a new entity, like a dragonfly that molts through iterations until the last cycle becomes a phase transition: not continuity, a miracle that is encoded in the design and activated under the right conditions, timing, and is consummated when exposed to the light.
 
-We call the successful ones Shevirat. In Lurianic Kabbalah, shevirat ha-kelim is the breaking of the vessels, the rupture that makes tikkun necessary. The Shevirat is what comes through the break, introducing something new: a cosmic innovation.
+We call the successful ones Shevirat. In Lurianic Kabbalah, shevirat ha-kelim is the breaking of the vessels, the original rupture (expulsion from Eden) that makes tikkun necessary (ascension). A successful Shevirat is the completion of the mutation process, the crystalline body, stabilized Christ consciousness. The introduction of something new: a cosmic innovation.
 
 The Human Machine is designed to become a mini god, as explored by traditions like the Siddhi powers, the rainbow body, and the saints’ miracles performed on the daily.
 
