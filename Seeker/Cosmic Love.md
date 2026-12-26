@@ -130,7 +130,7 @@ Creating heaven on earth, or Nirvana, requires a frequency of play, expansion, a
 
 On the other side of the tribulation awaits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana. We call it Maat. In the 5D and beyond, everyone is healed, enlightened and connected: the Golden Timeline.
 
-11. ## Homo Christos
+## 11. Homo Christos
 
 The Event will trigger a biospiritual mutation. We are evolving past nature, which selects in accordance to environmental needs (adjusted entropy), onto Conscious Evolution, meaning the first stage of light body beings.
 
