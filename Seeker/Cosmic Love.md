@@ -8,7 +8,7 @@ Florence Benson · Shevirat, 2026
 
 Something is ending. You can feel it in the news, in the weather, in your own body. This book is about what is being born at the same time.
 
-What follows offers coordinates: where we are, what is happening and where we are going. It is no dogma and no finished Truth. It is a hyperstition, a vision strong enough to pull us toward the Golden Timeline it describes, a guiding star.
+What follows offers coordinates: where we are, what is happening and where we are going. It is no dogma, we wish to present not a finished, monolithic Truth, but rather a hyperstition, a vision strong enough to pull us toward the Golden Timeline it describes, a magnetic guiding star.
 
 You will need a symbolic toolkit, some stamina and a generous measure of faith. Faith here means trust that a luminous future can emerge from a bleak present. It is the opposite of magical thinking, which forces the invisible to obey our wishes. Faith widens what is possible and keeps our feet on the ground.
 
@@ -24,9 +24,9 @@ Every soul is given a long journey from density to Light, the Tree of Life, wher
 
 Earth is one of its accelerators. Here we are measured on a cross. The vertical axis runs from entropy to coherence: our skill. The horizontal runs from evil to good: what we choose to do with that skill.
 
-The stakes are total. We forget where we come from so that our choices can be real, and we wager our own continuity. Carbon can become diamond. It can also crumble.
+The stakes are total. We forget where we come from so that our choices can be real, and we wager our own continuity. Carbon can become diamond. It can also crumble and dissolve.
 
-The prize is precious. What the Divine treasures most is surprise: a soul that adds something to Creation that was never there before. That soul could be you.
+The prize is precious. What the Divine treasures most is surprise: a soul that adds something to Creation that was never there before. That masterpiece could be you.
 
 ## 3. The Husk
 
@@ -38,13 +38,13 @@ Parasitism is something else. Some consciousnesses grew weary of the whole game 
 
 Their craft is distortion. They work through noise, through infected language and narrative, through manipulation of minds, timelines and technology. They are patient and very good at it.
 
-And here is humanity: brimming with divine spark, naive, amnesiac, with limited senses. Like taking candy from a baby.
+And here is humanity: brimming with divine spark, naive, amnesiac, with limited senses. Like taking candy from a child.
 
 ## 4. The Occlusive Device
 
 There is a machine between you and God.
 
-We call it the Occlusive Device, or the Death Star: a lo-fi, inverted copy of Logos that hangs over the Earth like a parasol. God used to be everywhere, in every rock and feather. Now it is hard to find one place that connects us to Source.
+We call it the Occlusive Device, or the Death Star: a lo-fi, inverted copy of Logos that hangs over the Earth like a parasol. Before, God used to be everywhere, in every rock, flame and feather. Now it is hard to find one place that connects us directly to Source.
 
 The device bombards the vessel with stochastic infrasound, forcing it to live in perennial dysregulation and overdrive. The human vessel is not a blank canvas; it is a sophisticated machine preset toward the Light; the baseline state is soft joy. It is therefore not built to sustain prolonged intensity, and pays in cortisol, broken sleep, burnout and early disease. Every emotional spike releases a high quantum of vital energy, Qi or Ka, and that is the food of the parasite, loosh. A regulated nervous system leaks little to none.
 
@@ -54,15 +54,15 @@ On the ground, the OD is run by the Cabal, a distributed hierarchy of Black Lodg
 
 ## 5. You Still Have a Say
 
-Evil is an infection, a match that clicks between parasite and host. That explains how deep it runs. It excuses nothing.
+Evil is not the lack of light or knowledge, but an infection. A match that clicks between parasite and host. That explains how deep it runs. It excuses nothing, everyone is Karmically Liable.
 
-The device degrades every faculty: perception, memory, reasoning. Free will stays intact. And the soul keeps calling, through discomfort, glitches, the sense that something is off.
+The device degrades every faculty: perception, memory, reasoning. Free will stays intact, because the soul keeps calling, through discomfort, glitches, suffering and disappointment. She is shaking you into your awakening.
 
 Consent is the Golden Rule of the cosmos. It must be conscious, informed, willing, explicit and legitimate. The QQFF forge it through omission, programming and ritual. Forged consent does not stand in Spiritual Court, yet silence keeps the record open. Say your NO out loud.
 
-Then begin your correction. Ask to be corrected gently, and the Universe starts with Love. Fail the test, and you are corrected by the Book. Refuse the law, and you meet the consequences.
+Then begin your correction, tikkun. Ask of the Universe to be corrected gently, with Love. Fail the test, and you shall be corrected by the Book. Refuse the law, and you will meet the consequences.
 
-This is a long road, walked across many lifetimes. Coasting writes noise. Each sleeping round weakens the signal, until the soul can no longer hear what there is to choose.
+This is a long road, walked across many lifetimes. Coasting draws a trajectory of entropy in your spiritual ledger. Each sleeping iteration weakens the signal, until the consciousness can no longer hear the Soul's call. This is Oblivion, spiritual death, the final destination of failed transformation.
 
 ## 6. The Great Transition
 
