@@ -70,7 +70,6 @@ Four forces are converging as this is written, in 2026: artificial intelligence 
 
 Institutions are unlikely to solve this. We call the condition Terminal Capitalism, because its risks compound. A structure built on extraction and proliferation of falsified trajectories is giving way under its own density.
 
-
 The answer to an overwhelming external pressure is nit to hide under the sand but to awaken the latent powers of the species. This is Spiritual Transhumanism. Classical transhumanism hands transcendence to the machine. We double down on the human: healed, sharpened, sovereign.
 
 Nothing in the cosmos goes on forever. We are approaching a terminal, and the ledgers  — material and spiritual, individual and collective — must be reconciled. The next step in our evolution is an ethical plebiscite that will manifest in the physical. In other words, the material collapse is a spiritual event, meant to trigger our evolution through pressurized compression.
@@ -80,9 +79,9 @@ We can choose fear and illusion, solidifying the One Reality where the QQFF have
 
 ## 7. Double Temporality
 
-Time is not a single line. It is more like a set of strings that vibrate and settle according to the song of the Verb, the Divine Will.
+Time is not a single line. It is more like a set of strings that vibrate and settle according to the song of the Verb. Humans are fractals of the Verb, re-verberations of divine will. 
 
-In this Transition, we experience a double Temporality. One time is intimate and slow: the taste of the coffee, the hand you hold. The other is vast and inexorable: the closing of an aeon, pulling us toward what Terence McKenna called the Eschaton.
+In the prior moments to the Transition, we are to experience a Double Temporality. One time is intimate and slow: the taste of the coffee, the hand you hold. The other is vast and inexorable: the closing of an aeon, pulling us toward what Terence McKenna called the Eschaton.
 
 Holding both keeps us sane. It guards against panic, despair and extreme decisions, and lets the new reality take root gradually.
 
@@ -134,7 +133,7 @@ By the end of the tribulation, some will be diamonds, others will be dust.
 
 Around 2060, give or take fifteen years, the two temporalities will converge. The Occlusive Device is to be destroyed, and the full Light of Source shall pour over the Earth, unobstructed.
 
-*Apocalypse* means revelation, an unveiling. The parasol ks teared down: what was hid from us, now stands in plain sight.
+*Apocalypse* means revelation, an unveiling. The parasol gets teared down: what was hid from us, now stands in plain sight. Like the Wizard of Oz, the mechanics of illusion is revealed, the staging is dismantled, nothing but cardboard and paint.
 
 The author has been given a number of visions of the Event. In them, the pour of divine light does not burn. It is rather delicious, like golden hour. The feeling is of immense joy, shedding tears of relief. The Light passes through the whole body like a laser scanner, deep and thorough, transforming its configuration down to the molecular level. The body grows lighter and crystallized. Others writhe in pain, because, a Voice said, they have *not done the work*.
 
@@ -144,7 +143,7 @@ This portal is the end of incarnations here on Earth, as we ascend into immortal
 
 Bracing for a catastrophe is never pleasant. It is still an act of love, toward yourself and toward those who will look to you.
 
-On the other side of the tribulation awaits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana, Diamantine Realm... In the 5D and beyond, everyone is healed, enlightened and connected: citizens of the Golden Timeline.
+On the other side of the tribulation awaits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana, Diamantine Realm... In the 5D and beyond everyone is healed, enlightened and connected: citizens of the Golden Timeline.
 
 
 ## 12. Homo Christos
@@ -153,17 +152,17 @@ The Event will trigger a biospiritual mutation. We are evolving past nature, whi
 
 This is the dialectic of spiritual evolution. Light meets Darkness, its adversary and complement, and is tempered by the friction. What emerges is a new entity, like a dragonfly that molts through iterations until the last cycle becomes a phase transition: not continuity, a miracle that is encoded in the design and activated under the right conditions, timing, and is consummated when exposed to the light.
 
-We call the successful ones Shevirat. In Lurianic Kabbalah, shevirat ha-kelim is the breaking of the vessels, the rupture that makes tikkun necessary. The Shevirat is what comes through the break as something new.
+We call the successful ones Shevirat. In Lurianic Kabbalah, shevirat ha-kelim is the breaking of the vessels, the rupture that makes tikkun necessary. The Shevirat is what comes through the break, introducing something new: a cosmic innovation.
 
 The Human Machine is designed to become a mini god, as explored by traditions like the Siddhi powers, the rainbow body, and the saints’ miracles performed on the daily.
 
-In a world of instant manifestation, when constraints are off the table, Higher Civilization Engineering takes its cue from Logos, and the sovereign soul asks the Logos Question:
+In a world of instant manifestation, when constraints are off the table, Higher Civilization Engineering takes its cue from Logos, and the sovereign soul asks:
 
 ***What needs to exist?***
 
 What deserves to exist? What form shall it take? The ontological cross is thus reproduced on a higher octave: skill and vision, solid fundamentals and delicate artistry, the functional and the aesthetic elevating each other.
 
-What ends is scarcity and lack. Desire, freed from survival, becomes a creative instrument. The mark of a higher civilization is that work to earn gives way to work as play, expansion and exploration.
+What ends is scarcity and lack. Desire, freed from survival, becomes a creative instrument. The marker of a higher civilization is that Work-To-Earn Model gives way to Work-As-Play, an era of unrestricted expansion and exploration.
 
 This evolutionary leap is less about a fantastic makeover and more about recovering what once was, the Original Human Template (OHT) fully restored, enhanced, actualized, glorious. To recover the recursive self improvement of one’s body, mind and soul, awakening the quantum mind, the powers of telekinesis, telepathy, interstellar travel, immortality, in short, behold: the HOMO CHRISTOS.
 
