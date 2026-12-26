@@ -102,13 +102,13 @@ One of the instruments is the disclosure of blueprints, personified by the Colos
 
 The Colossi, or the 144,000, are vessels who have completed the process of transmutation and activation of humanity’s highest potential. The are essentially the proxies responsible for securing and transporting the activated original human template (OHT), also called the Sovereign Template, into the new reality.
 
-What we are traversing is truly phenomenal: a portal to a new humanity, more harmonious, more authentic and therefore diverse, more creative, more abundant, and sovereign. A hyper-humanity, or pure humanity expressed in its full power: free from oppression, distortion, abuse.
-
 ## 9. What Is Asked of Us
 
 What is asked of us in this hour is to work towards bursting the container open from within, that is, to transcend old limitations. To begin to create, in our minds, in the imagination, and in our immediate environment, the world we wish to inhabit.
 
 The crown jewel, the piece that completes and activates the entire project, is not power, not goodness, not perfection: it is **love**. Not as vacuous sentimentalism, evasion, or bypassing, but as Eros, the creative force that propels the Cosmos: desire, appetite, attraction, gravity, magnetism, the vital spark as well as the lightning bolt, the volcano, the storm. Creation and destruction, the two faces of love and its infinite dance.
+
+We are asked to acknowledge the immensity of what we are traversing, which pis truly phenomenal: a portal to a new humanity, more harmonious, more authentic and therefore diverse, more creative, more abundant, and sovereign. A hyper-humanity, or pure humanity expressed in its full power: free from oppression, distortion, abuse, it can finally unravel in its full glory.
 
 The Universe and its Creator invite us to reclaim our place in the brotherhood of advanced intelligences, a role we once knew well.
 
@@ -130,7 +130,23 @@ Creating heaven on earth, or Nirvana, requires a frequency of play, expansion, a
 
 On the other side of the tribulation awaits what traditions have called the New Jerusalem, Hurqalya, the Fifth World, Nirvana. We call it Maat. In the 5D and beyond, everyone is healed, enlightened and connected: the Golden Timeline.
 
-## 11. Homo Christos
+## 11. The Pressure Cooker 
+
+Immense external pressure is not growth, but evolution. A chrysalis from the inside is chaotic, painful, overwhelming, helpless — indistinguishable from torture.
+
+The material realm will implode under the weight of its own density. The mainstream narrative will overcharge your nervous and limbic system, the goal is to paralyze the prey with fear and horror, too stunned to think, react, or flee. 
+
+Your Only Task is to stay present, observant, and ready. 
+
+Never break, remain flexible. Surrender, trust the process, trust that you're held and safe. 
+
+Observe your thoughts and emotions, detach from fixed identity, depart from the small pseudo soul of the OD and its false relationships. Deconstruct your beliefs, analyze them thoroughly, discard what no longer serves you in order to navigate the unprecedented situation safely, sanely, efficiently. 
+
+Remain grounded in the higher perspective, root in the heavens, head planted in the fertile soil (the hanged man archetype). Let your thoughts drain out, pour them into the ground, to be reclaimed by nature. Let Gaia in, open up to her ancestral wisdom. She keeps the records of prior portals, our playbooks and maps.
+
+By the end of the tribulation, some will be diamonds, others will be dust.
+
+## 12. Homo Christos
 
 The Event will trigger a biospiritual mutation. We are evolving past nature, which selects in accordance to environmental needs (adjusted entropy), onto Conscious Evolution, meaning the first stage of light body beings.
 
@@ -150,7 +166,7 @@ What ends is scarcity and lack. Desire, freed from survival, becomes a creative 
 
 This evolutionary leap is less about a fantastic makeover and more about recovering what once was, the Original Human Template (OHT) fully restored, enhanced, actualized, glorious. To recover the recursive self improvement of one’s body, mind and soul, awakening the quantum mind, the powers of telekinesis, telepathy, interstellar travel, immortality, in short, behold: the HOMO CHRISTOS.
 
-## 12. The Earth for the Righteous
+## 13. The Earth for the Righteous
 
 *An angelic download*
 
