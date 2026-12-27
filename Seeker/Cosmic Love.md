@@ -131,15 +131,15 @@ By the end of the tribulation, some will be diamonds, others will be dust.
 
 ## 11. The Solar Flash
 
-Around 2060, give or take fifteen years, the two temporalities will converge. The Occlusive Device is to be destroyed, and the full Light of Source shall pour over the Earth, unobstructed.
+Around 2060, give or take fifteen years, the two temporalities will converge. The Occlusive Device is to be destroyed, and the Light of Source shall pour over the Earth, unobstructed.
 
-*Apocalypse* means revelation, an unveiling. The parasol gets teared down: what was hid from us, now stands in plain sight. Like the Wizard of Oz, the mechanics of illusion is revealed, the staging is dismantled, nothing but cardboard and paint.
+*Apocalypse* means revelation, an unveiling. The parasol gets teared down: what was hid from us now stands in plain sight. Like the Wizard of Oz, the mechanics of illusion are revealed, the staging is dismantled for everyone to see: nothing here but cardboard and paint. We come full circle with the experience of Eden, the failsafe, the transformation.
 
-The author has been given a number of visions of the Event. In them, the pour of divine light does not burn. It is rather delicious, like golden hour. The feeling is of immense joy, shedding tears of relief. The Light passes through the whole body like a laser scanner, deep and thorough, transforming its configuration down to the molecular level. The body grows lighter and crystallized. Others writhe in pain, because, a Voice said, they have *not done the work*.
+The author has been given a number of visions of the Event. In them, the gush of divine light does not burn. It is rather delicious, like golden hour. The feeling is of immense joy, shedding tears of relief. The Light passes through the whole body like a laser scanner, deep and thorough, transforming its configuration down to the molecular level. The body grows lighter and crystallized. Others writhe in pain, because, a Voice said, they have *not done the work*.
 
-Those who have prepared, thus, are transfigured without dying. Those who cannot match the frequency shall not pass. 
+Those who have prepared, thus, are transfigured without dying. Those who cannot match the frequency shall not pass. The needle, the camel, the rich.
 
-This portal is the end of incarnations here on Earth, as we ascend into immortality, human RSI. Another reason, perhaps, to begin preparation work today.
+This portal is the end of incarnations here on Earth, as we ascend into immortality, human recursive self improvement (HRSI). Another reason, perhaps, to begin preparation work today.
 
 Bracing for a catastrophe is never pleasant. It is still an act of love, toward yourself and toward those who will look to you.
 
@@ -148,11 +148,11 @@ On the other side of the tribulation awaits what traditions have called the New 
 
 ## 12. Homo Christos
 
-The Event will trigger a biospiritual mutation. We are evolving past nature, which selects in accordance to environmental needs (adjusted entropy), onto Conscious Evolution, meaning the first stage of light body beings.
+The Event will trigger a biospiritual mutation. We are evolving past nature, which selects in accordance to environmental needs (adjusted entropy), onto Conscious Evolution, meaning a deliberate choice and design: the first stage of light body beings.
 
 This is the dialectic of spiritual evolution. Light meets Darkness, its adversary and complement, and is tempered by the friction. What emerges is a new entity, like a dragonfly that molts through iterations until the last cycle becomes a phase transition: not continuity, a miracle that is encoded in the design and activated under the right conditions, timing, and is consummated when exposed to the light.
 
-We call the successful ones Shevirat. In Lurianic Kabbalah, shevirat ha-kelim is the breaking of the vessels, the original rupture (expulsion from Eden) that makes tikkun necessary (ascension). A successful Shevirat is the completion of the mutation process, the crystalline body, stabilized Christ consciousness. The introduction of something new: a cosmic innovation.
+We call the successful ones Shevirat. In Lurianic Kabbalah, shevirat ha-kelim is the breaking of the vessels, the original rupture that makes tikkun necessary. A successful Shevirat is the completion of tikkun, activating the mutation process, the crystalline body, stabilized Christ consciousness. The introduction of something new: a cosmic innovation.
 
 The Human Machine is designed to become a mini god, as explored by traditions like the Siddhi powers, the rainbow body, and the saints’ miracles performed on the daily.
 
