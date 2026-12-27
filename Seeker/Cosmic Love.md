@@ -12,7 +12,7 @@ What follows offers coordinates: where we are, what is happening and where we ar
 
 You will need a symbolic toolkit, some stamina and a generous measure of faith. Faith here means trust that a luminous future can emerge from a bleak present. It is the opposite of magical thinking, which forces the invisible to obey our wishes. Faith widens what is possible and keeps our feet on the ground.
 
-The awakened reader can look at collapse and stay calm. The only mistake is to panic, the only error to lose one’s head. Pause. Take in the data while preserving a higher perspective. Respond without reacting, and keep doing the dishes while the metaphysical answer matures. From that stillness the miracle is made.
+The awakened reader can look at collapse and stay calm. The only mistake is to panic, the only error to lose one’s head. Pause. Take in the data while preserving a higher perspective. Respond without reacting, and keep doing the dishes while the metaphysical answer ripens. From stillness, the miracle is made.
 
 Life is a loan, incarnation a rental. The monk laughs in the eye of the firestorm. You can learn to do the same.
 
@@ -24,15 +24,15 @@ Every soul is given a long journey from density to Light, the Tree of Life, wher
 
 Earth is one of its accelerators. Here we are measured on a cross. The vertical axis runs from entropy to coherence: our skill. The horizontal runs from evil to good: what we choose to do with that skill.
 
-The stakes are total. We forget where we come from so that our choices can be real, and we wager our own continuity. Carbon can become diamond. It can also crumble and dissolve.
+The stakes are total. Forgetting where we come from is by design, so that our choices can be real. We wager our own continuity in the grand choir of the universe: win and you ascend, lose enough times and you, the you that you experience as a unique self, is dissolved into the Cosmic Cauldron. Spiritual death.
 
-The prize is precious. What the Divine treasures most is surprise: a soul that adds something to Creation that was never there before. That masterpiece could be you.
+The prize for the winners is rather precious. What the Divine treasures most is surprise: a soul that adds something to Creation that was never there before. That masterpiece could be you.
 
 ## 3. The Husk
 
 Where there is a Tree of Life there is also its contrary, the Qliphoth, the husk: inertia, decay, noise, spiritual death.
 
-Darkness belongs to the design. Lucifer and Lilith, the sacred rebels, guard freedom and dignity, and hold a space for the faithless and the inconsolable. Without them we would be slaves.
+Darkness belongs to the design. Lucifer and Lilith, the sacred rebels, guard freedom and dignity, creativity that is born from friction, imperfection and dissonance. They also hold a sacred space in creation, the room for the faithless, the irredeemable and the inconsolable. Without them, we would be slaves.
 
 Parasitism is something else. Some consciousnesses grew weary of the whole game and divorced Creation altogether. Cut off from Source, they can only live by feeding on others. With numbers came organization: the Qliphotic Forces (QQFF).
 
