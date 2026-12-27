@@ -70,11 +70,11 @@ Four forces are converging as this is written, in 2026: artificial intelligence 
 
 Institutions are unlikely to solve this. We call the condition Terminal Capitalism, because its risks compound. A structure built on extraction and proliferation of falsified trajectories is giving way under its own density.
 
-The answer to an overwhelming external pressure is nit to hide under the sand but to awaken the latent powers of the species. This is Spiritual Transhumanism. Classical transhumanism hands transcendence to the machine. We double down on the human: healed, sharpened, sovereign.
+The answer to an overwhelming external pressure is nit to hide under the sand but to awaken the latent powers of the species. This is Spiritual Transhumanism (SPITRA), hyper-humanity. Classical transhumanism hands transcendence to the machine. SPITRA doubles down on the human template: healed, sharpened, sovereign. Such advanced human being would naturally gravitate towards the Light, because this is their configuration: the threshold is ethical, the survival of the purest ***hearts***.
 
 Nothing in the cosmos goes on forever. We are approaching a terminal, and the ledgers  — material and spiritual, individual and collective — must be reconciled. The next step in our evolution is an ethical plebiscite that will manifest in the physical. In other words, the material collapse is a spiritual event, meant to trigger our evolution through pressurized compression.
 
-We can choose fear and illusion, solidifying the One Reality where the QQFF have a full stronghold, culminating their project of Total Destruction. Or we can choose the Ontological Exodus, a fork in the timeline that bridges our reality to the Golden Timeline. A Yin Revolution, a sudden, definitive switch in consciousness, a thunderbolt of Truth that changes our destiny forever.
+We can choose fear and illusion, solidifying the One Reality where the QQFF have a full stronghold, culminating their project of Total Obliteration. Or we can choose the Ontological Exodus, a fork in the timeline that bridges our present reality to the Golden Timeline. A Yin Revolution, a sudden, definitive switch in consciousness, a thunderbolt of Truth that changes our destiny forever.
 
 
 ## 7. Double Temporality
