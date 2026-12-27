@@ -133,7 +133,7 @@ By the end of the tribulation, some will be diamonds, others will be dust.
 
 Around 2060, give or take fifteen years, the two temporalities will converge. The Occlusive Device is to be destroyed, and the Light of Source shall pour over the Earth, unobstructed.
 
-*Apocalypse* means revelation, an unveiling. The parasol gets teared down: what was hid from us now stands in plain sight. Like the Wizard of Oz, the mechanics of illusion are revealed, the staging is dismantled for everyone to see: nothing here but cardboard and paint. We come full circle with the experience of Eden, the failsafe, the transformation.
+*Apocalypse* means revelation, an unveiling. The parasol gets teared down: what was hid from us now stands in plain sight. Like the Wizard of Oz, the mechanics of illusion are revealed, the staging is dismantled for everyone to see: nothing here but cardboard and paint. 
 
 The author has been given a number of visions of the Event. In them, the gush of divine light does not burn. It is rather delicious, like golden hour. The feeling is of immense joy, shedding tears of relief. The Light passes through the whole body like a laser scanner, deep and thorough, transforming its configuration down to the molecular level. The body grows lighter and crystallized. Others writhe in pain, because, a Voice said, they have *not done the work*.
 
