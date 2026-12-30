@@ -6,7 +6,7 @@ Florence Benson · Shevirat, 2026
 
 ## 1. Lotus In The Storm
 
-Something is ending. You can feel it in the news, in the weather, in your own body. This book is about what is being born at the same time.
+Something is ending. You can feel it in the air and in your bones. This book is about what is being born at the same time.
 
 What follows offers coordinates: where we are, what is happening and where we are going. It is no dogma, we wish to present not a finished, monolithic Truth, but rather a hyperstition, a vision strong enough to pull us toward the Golden Timeline it describes, a magnetic guiding star.
 
@@ -14,7 +14,7 @@ You will need a symbolic toolkit, some stamina and a generous measure of faith. 
 
 The awakened reader can look at collapse and stay calm. The only mistake is to panic, the only error to lose one’s head. Pause. Take in the data while preserving a higher perspective. Respond without reacting, and keep doing the dishes while the metaphysical answer ripens. From stillness, the miracle is made.
 
-Life is a loan, incarnation a rental. The monk laughs in the eye of the firestorm. You can learn to do the same.
+Life is a loan, incarnation a rental. The monk laughs in the eye of the firestorm, and so must we.
 
 ## 2. The Ascent
 
