@@ -76,7 +76,7 @@ The EP is more likely the product of intense spiritual and psychological warfare
 
 They emerge from the gutter, blossom on the sidewalk of a forgotten dusty town. Spring in the desert, screaming their unique and rare beauty to the elements, refusing to rot. From the murkiest stale waters, the Lotus shines through. Unflinching, unbothered, locked in.
 
-An EP will reinvent joy from first principles. Will patiently trace the circuits and connections, only to find the old hardware is gone — replaced with a fully upgraded, state-of-the-art version. A prototype. A blueprint. Their heart is no longer a small cell inside their body, but the sturdy structure of the Field itself.
+An EP will reinvent joy from first principles. Will patiently trace the circuits and connections, only to find the old hardware is gone — replaced with a fully upgraded, state-of-the-art version. A diamantine body, their heart no longer a piece inside their body, but the sturdy structure of the Field itself.
 
 Others will observe the first iterations and scoff. To them, the EP's trajectory is illegible, discontinuous, random. The EP is unconcerned. The EP will finish adjustments and deliver the whole product in one piece, fully rendered in detail, without a trace of the effort, the sweat, the blood, the tears.
 
