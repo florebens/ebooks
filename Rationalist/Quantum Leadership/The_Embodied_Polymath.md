@@ -12,7 +12,7 @@ The old map is obsolete. The untethered specialist is someone who has become pro
 
 The problem in the new paradigm is no longer scarcity. It is abundance without orientation. What to build when there are no needs to solve, no pain points to address, infinite resources and time? How to orient the query, how to define a decision-making system when the external constraints that previously defined it, have dissolved?
 
-This book is the entryway for the one who already knows the past is toast and is seeking the new frame. It does not bootstrap. It does not remediate. The system is reorganizing at higher complexity: the dawn of a new civilization.
+This book is the entryway for the one who knows the past is cooked and is seeking the new frame. It does not bootstrap. It does not remediate. The system is reorganizing at higher complexity: the dawn of a new civilization.
 
 Our framework is oriented towards High Civilization Engineering. This approach is coupled with a certain type of leader, the Embodied Polymath: not a generalist, not a *savant*, but an all-terrain Mystic with a STEM processor.
 
