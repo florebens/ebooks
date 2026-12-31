@@ -38,7 +38,7 @@ The Greeks had a word: skholè. The root of the word school, ironically. Time li
 
 The post-singularity condition makes skholè structurally available to a wider cohort than at any prior point in history. Almost nobody has the conceptual equipment to inhabit it without collapsing back into productivity theater. The Embodied Polymath framework builds that equipment.
 
-Excellence without a fixed object is still excellence. Taste, calibration, mastery — these are load-bearing even when there is no external problem demanding them. This is the philosophical core. Everything else is scaffolding around that claim.
+Excellence without a fixed object is still excellence. Taste, calibration, mastery — these are load-bearing even when there is no external problem demanding them. This is the philosophical core. Can we pull off the transition from a Work-To-Earn to a Work-As-Play Model?
 
 ---
 
@@ -48,7 +48,7 @@ Consider the billionaire genius.
 
 Brilliant, often, in their domain. Completely insulated from friction by money and staff. They have structured their entire lives to never have to engage the substrate of ordinary existence — the meals, the shopping list, the actual shopping, the household upkeeping. Most have no practical skills, no street smarts, no instinct. They are defanged; the ego nurtured into weakness.
 
-The ego is the main liability of the human machine. It is the calcified Shadow of our inner child — all of the things left unsaid, unprocessed, uncomprehended when we were little. The EP is born when the ego is matured, transformed into a Self. The Identity — the mask and costume of the ego cosplaying as an adult — is then dissolved. The Matrix has thus lost its grip on the emancipated node. Detachment unlocked.
+The ego is the main liability of the human machine. It is the calcified Shadow of our inner child — all of the things left unsaid, unprocessed, uncomprehended when we were new to the world. The EP is born when the ego is matured, transformed into a Self. The Identity — the mask and costume of the ego cosplaying as an adult — is then dissolved. The Matrix has thus lost its grip on the emancipated node. Detachment unlocked.
 
 The privileged, profound disconnection from the substrate of reality is also a liability: one cannot understand economy or elegance if constraint has been engineered out of the environment. One cannot appreciate logistics without friction. One cannot model actual pain points if said models have a systematic blind spot right at the base. And. It. Shows — in the policies, in the products, in the cope.
 
@@ -82,7 +82,7 @@ Others will observe the first iterations and scoff. To them, the EP's trajectory
 
 The result will be impeccable, excellent, incontestable. A monolith of commitment to truth. Timely, unprecedented. In retrospect: obvious, necessary, perfectly adjusted to the problem set.
 
-A gentle genius. A diamond with tender core. The Paradox herself, steady and ready to roll.
+A gentle genius. A diamond with tender core. The Paradox herself, lean, robust, steady and ready to roll.
 
 ---
 
@@ -203,12 +203,12 @@ The question circles back here, at civilizational scale. When everything is poss
 
 Aesthetics, then, is not decoration but civilizational intelligence — the capacity to perceive and produce quality at scale, to distinguish what is worth building from the infinite potential of the Field.
 
-Function and testament at the same level. The signs of Alignment are precision, complexity and harmony. Architectural polysemy. An optimized human machine. A monument that is also a weapon, a turbine, a temple, a port, a map (Giza).
+Function and testament at the same level. The markers of Alignment are precision, complexity and harmony. Optimized architectural polysemy. A monument that is also a weapon, a turbine, a temple, a port, a map (Giza).
 
 This is the Square and Compass of the Gods. Not taste, not function, but the diamantine instrument of discernment and execution that looks across the full range of the possible and asks: what deserves permanent form? What, built now, will instruct civilizations we cannot yet imagine? What is the truest expression of what this species became at its highest point of coherence?
 
 At this level, we must note, the full humanities processor is required. High Civilization Engineering cannot be derived from data, delegated to an algorithm, or resolved by convention and hierarchy. Humanities contribute the Delta that advances what would otherwise be set back to default.
 
-Alignment is the one faculty that has no substitute, the substrate being the organic body traversing a uniquely specific trajectory across the Ontological Cross. A thousand aligned nodes will produce a strong, bright, timeless civilization.
+Alignment is the one faculty that has no substitute, the substrate being the organic body traversing a uniquely specific trajectory across the Ontological Cross. A thousand aligned nodes will produce a strong, bright, timeless civilization: humanity's Golden Timeline.
 
 --- END ---
