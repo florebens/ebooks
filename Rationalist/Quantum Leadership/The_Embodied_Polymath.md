@@ -48,8 +48,6 @@ Consider the billionaire genius.
 
 Brilliant, often, in their domain. Completely insulated from friction by money and staff. They have structured their entire lives to never have to engage the substrate of ordinary existence — the meals, the shopping list, the actual shopping, the household upkeeping. Most have no practical skills, no street smarts, no instinct. They are defanged; the ego nurtured into weakness.
 
-The ego is the main liability of the human machine. It is the calcified Shadow of our inner child — all of the things left unsaid, unprocessed, uncomprehended when we were new to the world. The EP is born when the ego is matured, transformed into a Self. The Identity — the mask and costume of the ego cosplaying as an adult — is then dissolved. The Matrix has thus lost its grip on the emancipated node. Detachment unlocked.
-
 The privileged, profound disconnection from the substrate of reality is also a liability: one cannot understand economy or elegance if constraint has been engineered out of the environment. One cannot appreciate logistics without friction. One cannot model actual pain points if said models have a systematic blind spot right at the base. And. It. Shows — in the policies, in the products, in the cope.
 
 Privilege breeds incompetence unless countered with actual craft, the swordsmith's sense of service and quiet devotion. It should be very hard to board the EP train with a first-class ticket.
@@ -60,7 +58,7 @@ The EP holds the ethos of ultimate self sufficiency: be your own wife. Be your o
 
 The EP is not merely skin in the game, it is *skinning the game*. 
 
-In the quantum architecture of the EP, the menial and the transcendent coexist and feed back into each other. The domestic cat will teach the EP how to handle a difficult client, and tending to the garden will show how to 10× the portfolio. 
+In the quantum architecture of the EP, the menial and the transcendent coexist and feed back into each other. The domestic cat will teach the EP how to handle a tricky client, and tending to the garden will show how to 10× the portfolio. 
 
 No task is below them, nothing is beyond scope. No issue is trivial. The EP is factually and spiritually responsible for an ecosystem of souls. Radical accountability meets ultimate capacity.
 
@@ -96,7 +94,7 @@ What you build when no one is watching, in a place where no one can ever see. It
 
 *Do you run any less because you are on the treadmill?*
 
-The EP is a hunter, a predator at all times — not in fight or flight, but regulated, serene, grounded. A master tactician. An exquisite timer. No stress is a threshold. The EP keeps stacking and lifting. No excuses, no rehearsal. One chance, one target, one perfect hit.
+The EP is a hunter, a predator at all times — not in fight or flight, but regulated, serene, grounded. He is patient and selective, restraint is apex behavior. A master tactician. An exquisite timer. No stress is a threshold. The EP keeps stacking and lifting. No excuses, no rehearsal. One chance, one target, one perfect hit.
 
 All the work that surrounds that hit, that made it possible, lives in the interior architecture of the EP. Past experiences, knowledge, movement, taste, statistics — meeting at the exact vortex of opportunity and execution.
 
